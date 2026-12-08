@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:44:25+00:00",
+ "updated": "2026-12-08T23:20:10+00:00",
  "sources": [
   {
    "name": "Loudic",
@@ -42,6 +42,28 @@
  ],
  "articles": [
   {
+   "title": "ABATTRE LA FOUDRE | Phantom Blade Zero - LET'S PLAY FR #19",
+   "link": "https://www.youtube.com/watch?v=oQHdh0KkZLY",
+   "date": "2026-12-08T17:13:34Z",
+   "source": "At0mium",
+   "category": "Découverte & avis",
+   "video": "oQHdh0KkZLY",
+   "image": "https://i.ytimg.com/vi/oQHdh0KkZLY/hq720.jpg",
+   "duration": 5372,
+   "views": 4346
+  },
+  {
+   "title": "GUNS of ESCHATON : La 1ère Heure et demie du jeu complet !",
+   "link": "https://www.youtube.com/watch?v=NEXn4-ViDZw",
+   "date": "2026-12-08T16:00:25Z",
+   "source": "Playmoo",
+   "category": "Découverte & avis",
+   "video": "NEXn4-ViDZw",
+   "image": "https://i.ytimg.com/vi/NEXn4-ViDZw/hq720.jpg",
+   "duration": 5711,
+   "views": 2856
+  },
+  {
    "title": "LA CHUTE DE DRACULA | Castlevania Belmont's Curse - LET'S PLAY FR #11",
    "link": "https://www.youtube.com/watch?v=OnpL8Wkp8nE",
    "date": "2026-12-07T17:37:05Z",
@@ -50,7 +72,7 @@
    "video": "OnpL8Wkp8nE",
    "image": "https://i.ytimg.com/vi/OnpL8Wkp8nE/hq720.jpg",
    "duration": 2566,
-   "views": 8831
+   "views": 11752
   },
   {
    "title": "VERTIGE SUR LE LAC | Phantom Blade Zero - LET'S PLAY FR #18",
@@ -61,7 +83,7 @@
    "video": "vP1B88-B0l4",
    "image": "https://i.ytimg.com/vi/vP1B88-B0l4/hq720.jpg",
    "duration": 4936,
-   "views": 10404
+   "views": 11057
   },
   {
    "title": "PHANTOM BLADE ZERO | #17 : La Forêt Rouge enneigée & Boss Yucong Marionnette déformée",
@@ -72,7 +94,7 @@
    "video": "95F3cLetS1c",
    "image": "https://i.ytimg.com/vi/95F3cLetS1c/hq720.jpg",
    "duration": 5114,
-   "views": 2629
+   "views": 2873
   },
   {
    "title": "GTA VI : nos avis après 250h de jeu (cumulées 🧠)",
@@ -83,7 +105,7 @@
    "video": "I7iUpLhfm70",
    "image": "https://i.ytimg.com/vi/I7iUpLhfm70/hq720.jpg",
    "duration": 9595,
-   "views": 33724
+   "views": 37644
   },
   {
    "title": "LA FIN DE TWILIGHT PRINCESS | The Legend of Zelda Twilight Princess - LET'S PLAY FR #16",
@@ -94,7 +116,7 @@
    "video": "l9DJZ9TKXj0",
    "image": "https://i.ytimg.com/vi/l9DJZ9TKXj0/hq720.jpg",
    "duration": 4506,
-   "views": 14693
+   "views": 15148
   },
   {
    "title": "L'atypique GUNS of ESCHATON n'est pas un Souls Like à mettre entre toutes les mains (Test PC)",
@@ -105,7 +127,7 @@
    "video": "ggmmNDaTptM",
    "image": "https://i.ytimg.com/vi/ggmmNDaTptM/hq720.jpg",
    "duration": 1162,
-   "views": 27682
+   "views": 29572
   },
   {
    "title": "ILS N'ONT AUCUNE LIMITE | Phantom Blade Zero - LET'S PLAY FR #17",
@@ -116,7 +138,7 @@
    "video": "VLroqFY_sU0",
    "image": "https://i.ytimg.com/vi/VLroqFY_sU0/hq720.jpg",
    "duration": 3504,
-   "views": 11947
+   "views": 12197
   },
   {
    "title": "PHANTOM BLADE ZERO | #16 : Domaine Illusoire, Boss Yuding & Lei Dang Le Canon Tigre",
@@ -127,7 +149,7 @@
    "video": "8mDWxjsskuU",
    "image": "https://i.ytimg.com/vi/8mDWxjsskuU/hq720.jpg",
    "duration": 10776,
-   "views": 3178
+   "views": 3258
   },
   {
    "title": "CE BOSS EST MAGISTRAL | The Legend of Zelda Twilight Princess - LET'S PLAY FR #15",
@@ -138,7 +160,7 @@
    "video": "ZOvZcMWHCPk",
    "image": "https://i.ytimg.com/vi/ZOvZcMWHCPk/hq720.jpg",
    "duration": 4268,
-   "views": 11640
+   "views": 11805
   },
   {
    "title": "LA CITÉ CÉLESTE | The Legend of Zelda Twilight Princess - LET'S PLAY FR #14",
@@ -149,7 +171,7 @@
    "video": "KtgcYD8fRBs",
    "image": "https://i.ytimg.com/vi/KtgcYD8fRBs/hq720.jpg",
    "duration": 5938,
-   "views": 14165
+   "views": 14359
   },
   {
    "title": "Valve est dans la bouillie jusqu'au genoux",
@@ -160,7 +182,7 @@
    "video": "5VQbUHgKTIk",
    "image": "https://i.ytimg.com/vi/5VQbUHgKTIk/hq720.jpg",
    "duration": 1487,
-   "views": 23641
+   "views": 25243
   },
   {
    "title": "LE MEILLEUR BOSS DU JEU ? | Phantom Blade Zero - LET'S PLAY FR #16",
@@ -171,7 +193,7 @@
    "video": "Q58YDD3EpmA",
    "image": "https://i.ytimg.com/vi/Q58YDD3EpmA/hq720.jpg",
    "duration": 3530,
-   "views": 13363
+   "views": 13465
   },
   {
    "title": "LA MALEDICTION DE IRIA | The Legend of Zelda Twilight Princess - LET'S PLAY FR #13",
@@ -182,7 +204,7 @@
    "video": "8zSGBi5ajo4",
    "image": "https://i.ytimg.com/vi/8zSGBi5ajo4/hq720.jpg",
    "duration": 4722,
-   "views": 13022
+   "views": 13133
   },
   {
    "title": "PHANTOM BLADE ZERO | #15 : Quai du Lac Gelé & Boss Maître épéiste du Blizzard",
@@ -193,7 +215,7 @@
    "video": "gCPsKR10uC8",
    "image": "https://i.ytimg.com/vi/gCPsKR10uC8/hq720.jpg",
    "duration": 5648,
-   "views": 3165
+   "views": 3232
   },
   {
    "title": "10 Jeux vidéo 🎮️ À Surveiller en DÉCEMBRE 2026 | #WISHLIST",
@@ -204,7 +226,7 @@
    "video": "A2V3a8UfAC8",
    "image": "https://i.ytimg.com/vi/A2V3a8UfAC8/hq720.jpg",
    "duration": 908,
-   "views": 26342
+   "views": 26536
   },
   {
    "title": "LE TEMPLE DU TEMPS | The Legend of Zelda Twilight Princess - LET'S PLAY FR #12",
@@ -215,7 +237,7 @@
    "video": "Ibr-WHZs0po",
    "image": "https://i.ytimg.com/vi/Ibr-WHZs0po/hq720.jpg",
    "duration": 5012,
-   "views": 15309
+   "views": 15389
   },
   {
    "title": "PHANTOM BLADE ZERO | #14 : Mont de l'Emprisonnement (part2) Boss Huangxing & Marionnette Charognarde",
@@ -226,7 +248,7 @@
    "video": "cm-ZvQ6xa_Q",
    "image": "https://i.ytimg.com/vi/cm-ZvQ6xa_Q/hq720.jpg",
    "duration": 6582,
-   "views": 3248
+   "views": 3283
   },
   {
    "title": "Ces jeux n'ont pas peur de GTA VI 💌",
@@ -237,18 +259,7 @@
    "video": "ir82ET8JWbA",
    "image": "https://i.ytimg.com/vi/ir82ET8JWbA/hq720.jpg",
    "duration": 5523,
-   "views": 26108
-  },
-  {
-   "title": "LE MANOIR DES GLACES | The Legend of Zelda Twilight Princess - LET'S PLAY FR #11",
-   "link": "https://www.youtube.com/watch?v=h3Xfc5j1z-U",
-   "date": "2026-11-29T08:33:32Z",
-   "source": "At0mium",
-   "category": "Découverte & avis",
-   "video": "h3Xfc5j1z-U",
-   "image": "https://i.ytimg.com/vi/h3Xfc5j1z-U/hq720.jpg",
-   "duration": 4896,
-   "views": 13785
+   "views": 26249
   },
   {
    "title": "Actus Rétro 🕹️EA Classics, TheA1200 ou Egg Console",
@@ -259,7 +270,7 @@
    "video": "tAWiZq0tik4",
    "image": "https://i.ytimg.com/vi/tAWiZq0tik4/hq720.jpg",
    "duration": 3756,
-   "views": 18574
+   "views": 18696
   },
   {
    "title": "PHANTOM BLADE ZERO | #13 : Lac Meigu (part2), Mont de l'Emprisonnement (part1) & Boss Zhu Yuan",
@@ -270,7 +281,7 @@
    "video": "tj837oAIcp4",
    "image": "https://i.ytimg.com/vi/tj837oAIcp4/hq720.jpg",
    "duration": 6598,
-   "views": 2933
+   "views": 2957
   },
   {
    "title": "PHANTOM BLADE ZERO | #12 : Lac Meigu (part1), Boss Yan Qiansui, Archer Borgne & Acolyte Guhe",
@@ -281,7 +292,7 @@
    "video": "tAaWZemg6iI",
    "image": "https://i.ytimg.com/vi/tAaWZemg6iI/hq720.jpg",
    "duration": 7730,
-   "views": 3242
+   "views": 3281
   },
   {
    "title": "Unreal Engine 6 : la clé de bras géante d'Epic Games",
@@ -292,7 +303,7 @@
    "video": "_D6bi_M2tHo",
    "image": "https://i.ytimg.com/vi/_D6bi_M2tHo/hq720.jpg",
    "duration": 1568,
-   "views": 37405
+   "views": 37540
   },
   {
    "title": "PHANTOM BLADE ZERO | #11 : Campement du Mandat (part2), Boss Disciples 7 étoiles & Yubi Marionnette",
@@ -303,7 +314,7 @@
    "video": "o6ehnvH_y4M",
    "image": "https://i.ytimg.com/vi/o6ehnvH_y4M/hq720.jpg",
    "duration": 6653,
-   "views": 3610
+   "views": 3636
   },
   {
    "title": "Pourquoi l'Allemagne ADORE les jeux de simulation ?",
@@ -314,7 +325,7 @@
    "video": "hhzLlmXwL2A",
    "image": "https://i.ytimg.com/vi/hhzLlmXwL2A/hq720.jpg",
    "duration": 405,
-   "views": 11023
+   "views": 11040
   },
   {
    "title": "PHANTOM BLADE ZERO | #10 : Campement du Mandat (part1), Boss Acolyte Lei Ting & Wan Ju Brise-Cuivre",
@@ -325,7 +336,7 @@
    "video": "1dHQ-BrQ0x0",
    "image": "https://i.ytimg.com/vi/1dHQ-BrQ0x0/hq720.jpg",
    "duration": 6260,
-   "views": 3749
+   "views": 3775
   },
   {
    "title": "Queen's Domain est l'un de nos jeux de l'année",
@@ -336,18 +347,7 @@
    "video": "QHUUUZvB7Mk",
    "image": "https://i.ytimg.com/vi/QHUUUZvB7Mk/hq720.jpg",
    "duration": 5594,
-   "views": 35056
-  },
-  {
-   "title": "BURNING SWORD Death Sun est sorti en early access et c'est loin d'être convaincant !",
-   "link": "https://www.youtube.com/watch?v=jiv1Aapi5hw",
-   "date": "2026-11-21T16:00:05Z",
-   "source": "Playmoo",
-   "category": "Découverte & avis",
-   "video": "jiv1Aapi5hw",
-   "image": "https://i.ytimg.com/vi/jiv1Aapi5hw/hq720.jpg",
-   "duration": 4141,
-   "views": 9360
+   "views": 35226
   },
   {
    "title": "Les petits jeux sont-ils le futur du jeu vidéo ?",
@@ -358,7 +358,7 @@
    "video": "s7p7vnM1Rek",
    "image": "https://i.ytimg.com/vi/s7p7vnM1Rek/hq720.jpg",
    "duration": 1959,
-   "views": 11944
+   "views": 11971
   },
   {
    "title": "GTA VI et le retour de la monoculture",
@@ -369,7 +369,7 @@
    "video": "dM4kICMm9Hw",
    "image": "https://i.ytimg.com/vi/dM4kICMm9Hw/hq720.jpg",
    "duration": 1627,
-   "views": 33326
+   "views": 33357
   },
   {
    "title": "RESONANCE est l'œuvre somme de FINAL FANTASY !",
@@ -380,7 +380,7 @@
    "video": "Ypn58CkxgPo",
    "image": "https://i.ytimg.com/vi/Ypn58CkxgPo/hq720.jpg",
    "duration": 1143,
-   "views": 27955
+   "views": 27960
   },
   {
    "title": "VALOR MORTIS est un Souls-Like UNIQUE en son genre !",
@@ -391,7 +391,7 @@
    "video": "32icze8rd0Q",
    "image": "https://i.ytimg.com/vi/32icze8rd0Q/hq720.jpg",
    "duration": 1056,
-   "views": 47517
+   "views": 47530
   },
   {
    "title": "DRAGON'S DOGMA 2 Dark Arisen mérite tout votre AMOUR !",
@@ -402,7 +402,7 @@
    "video": "GAb2HD9FhaY",
    "image": "https://i.ytimg.com/vi/GAb2HD9FhaY/hq720.jpg",
    "duration": 1198,
-   "views": 39278
+   "views": 39305
   },
   {
    "title": "ACE COMBAT 8 est une addiction, mais j'en attendais BIEN plus...",
@@ -413,7 +413,7 @@
    "video": "XI0jf-9qI3I",
    "image": "https://i.ytimg.com/vi/XI0jf-9qI3I/hq720.jpg",
    "duration": 1161,
-   "views": 17401
+   "views": 17408
   },
   {
    "title": "L'HISTOIRE de CONTROL • Analyse et explications",
@@ -424,7 +424,7 @@
    "video": "XGVP42-Xt_g",
    "image": "https://i.ytimg.com/vi/XGVP42-Xt_g/hq720.jpg",
    "duration": 4114,
-   "views": 64534
+   "views": 64563
   },
   {
    "title": "Le jeu le plus BRILLANT de l'année",
@@ -435,7 +435,7 @@
    "video": "DJDS_3Hawww",
    "image": "https://i.ytimg.com/vi/DJDS_3Hawww/hq720.jpg",
    "duration": 1088,
-   "views": 8823
+   "views": 8825
   },
   {
    "title": "ONIMUSHA: WAY OF THE SWORD est aussi fascinant que désolant...",
@@ -446,7 +446,7 @@
    "video": "e8gZl76KMn8",
    "image": "https://i.ytimg.com/vi/e8gZl76KMn8/hq720.jpg",
    "duration": 1166,
-   "views": 18044
+   "views": 18047
   },
   {
    "title": "A Plague Tale Resonance, la SURPRISE du chef !",
@@ -457,7 +457,7 @@
    "video": "r7IcKcDcwA4",
    "image": "https://i.ytimg.com/vi/r7IcKcDcwA4/hq720.jpg",
    "duration": 1092,
-   "views": 9334
+   "views": 9335
   },
   {
    "title": "Mon avis rapide sur la TARNISHED EDITION d'Elden Ring !",
@@ -468,7 +468,7 @@
    "video": "KIj1zw0h0d4",
    "image": "https://i.ytimg.com/vi/KIj1zw0h0d4/hq720.jpg",
    "duration": 737,
-   "views": 27858
+   "views": 27862
   },
   {
    "title": "MORTAL SHELL 2 est à deux doigts de la PERFECTION !",
@@ -479,10 +479,80 @@
    "video": "5SqebwyVtcs",
    "image": "https://i.ytimg.com/vi/5SqebwyVtcs/hq720.jpg",
    "duration": 1315,
-   "views": 48362
+   "views": 48384
   }
  ],
  "news": [
+  {
+   "title": "GTA 6 est maintenant jouable sans console, Xbox annonce une grande première",
+   "link": "https://www.xboxygen.com/News/377552-gta-6-est-maintenant-jouable-sans-console-xbox-annonce-une-grande-premiere",
+   "date": "2026-12-08T20:48:14+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/gta-6-tv-samsung-sans-console.jpg"
+  },
+  {
+   "title": "Game Awards 2026 : 14 annonces ne sont déjà plus un secret",
+   "link": "https://www.xboxygen.com/News/377506-game-awards-2026-les-annonces-et-jeux-confirmes-a-lavance",
+   "date": "2026-12-08T17:01:29+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Game-Awards-2026.jpg"
+  },
+  {
+   "title": "Après son départ de Xbox, Compulsion Games annonce une série TV South of Midnight",
+   "link": "https://www.xboxygen.com/News/377545-apres-son-depart-de-xbox-compulsion-games-annonce-une-serie-tv-south-of-midnight",
+   "date": "2026-12-08T16:56:54+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/08/south-of-midnight-hazel.jpg"
+  },
+  {
+   "title": "Ce FPS gratuit veut frapper fort en 2027 : THE FINALS dévoile ses prochains grands chantiers",
+   "link": "https://www.xboxygen.com/News/377536-ce-fps-gratuit-veut-frapper-fort-en-2027-the-finals-devoile-ses-prochains-grands-chantiers",
+   "date": "2026-12-08T16:36:35+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/10/The-Finals-saison-Prime-Time.jpg"
+  },
+  {
+   "title": "Minecraft brise la glace avec The Deep Freeze, sa dernière mise à jour de 2026",
+   "link": "https://www.xboxygen.com/News/377529-minecraft-brise-la-glace-avec-the-deep-freeze-sa-derniere-mise-a-jour-de-2026",
+   "date": "2026-12-08T16:21:53+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Minecraft-Deep-Freeze.jpg"
+  },
+  {
+   "title": "Le premier trailer de la téléréalité Fallout est là : 1 million de dollars attend le vainqueur",
+   "link": "https://www.xboxygen.com/News/377519-le-premier-trailer-de-la-telerealite-fallout-est-la-1-million-de-dollars-attend-le-vainqueur",
+   "date": "2026-12-08T16:04:16+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Fallout-Shelter-The-Experiment-7.jpg"
+  },
+  {
+   "title": "Overwatch : la saison 6 est là et semble teaser une collaboration avec Fallout",
+   "link": "https://www.xboxygen.com/News/377510-overwatch-la-saison-6-est-la-et-semble-teaser-une-collaboration-avec-fallout",
+   "date": "2026-12-08T15:36:26+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Overwatch-Saison-6-Hudson.jpg"
+  },
+  {
+   "title": "Elle s’inspire de GTA 6 pour faire faire les courses à son copain… et vous pouvez utiliser son application",
+   "link": "https://www.xboxygen.com/News/377494-elle-sinspire-de-gta-6-pour-faire-faire-les-courses-a-son-copain-et-vous-pouvez-utiliser-son-application",
+   "date": "2026-12-08T14:21:11+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/GTA-6-carte-quete-vraie-vie.jpg"
+  },
+  {
+   "title": "Lancé dans le Xbox Game Pass fin novembre, Arkheron ferme déjà ses portes… et son studio aussi",
+   "link": "https://www.xboxygen.com/News/377484-lance-dans-le-xbox-game-pass-fin-novembre-arkheron-ferme-deja-ses-portes-et-son-studio-aussi",
+   "date": "2026-12-08T13:43:33+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/11/Arkheron.jpg"
+  },
+  {
+   "title": "Nouvelle mise à jour de Cyberpunk 2077 : voici la liste des nouveautés et changements du patch 2.51",
+   "link": "https://www.xboxygen.com/News/377473-nouvelle-mise-a-jour-de-cyberpunk-2077-voici-la-liste-des-nouveautes-et-changements-du-patch-2-51",
+   "date": "2026-12-08T13:25:09+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/07/cyberpunk-2077-40-millions.jpg"
+  },
   {
    "title": "GTA 6 : la nouvelle mise à jour du 8 décembre est disponible, voici le patch notes complet en français",
    "link": "https://www.xboxygen.com/News/377346-gta-6-la-nouvelle-mise-a-jour-du-8-decembre-est-disponible-voici-le-patch-notes-complet-en-francais",
@@ -519,74 +589,46 @@
    "image": "https://www.xboxygen.com/wp-content/uploads/2026/11/Path-of-Exile-2-1-5.jpg"
   },
   {
-   "title": "“C’est la pire chose qui soit arrivée à l’industrie “: le Xbox Game Pass vivement critiqué par Richard Browne",
-   "link": "https://www.xboxygen.com/News/377409-cest-la-pire-chose-qui-soit-arrivee-a-lindustrie-le-xbox-game-pass-vivement-critique-par-richard-browne",
-   "date": "2026-12-08T09:59:49+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/05/Xbox-Game-Pass-Essential.jpg"
+   "title": "GTA 6 se met à jour avec une update qui corrige plusieurs bugs qui pouvaient être bloquants durant certaines missions",
+   "link": "https://www.actugaming.net/gta-6-se-met-a-jour-avec-une-update-qui-corrige-plusieurs-bugs-qui-pouvaient-etre-bloquants-durant-certaines-missions-840916/",
+   "date": "2026-12-08T17:15:32+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/08/gta-6-jason-lucia-4.jpg"
   },
   {
-   "title": "Rayman Legends Retold n’est qu’une étape : Ubisoft voit déjà plus loin pour la licence",
-   "link": "https://www.xboxygen.com/News/377414-rayman-legends-retold-nest-quune-etape-ubisoft-voit-deja-plus-loin-pour-la-licence",
-   "date": "2026-12-08T09:36:46+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/06/rayman-legends-retold-remake.jpg"
+   "title": "South of Midnight : Après être passé près de la fermeture, Compulsion Games va adapter son jeu en série TV",
+   "link": "https://www.actugaming.net/south-of-midnight-apres-etre-passe-pres-de-la-fermeture-compulsion-games-va-adapter-son-jeu-en-serie-tv-840913/",
+   "date": "2026-12-08T16:43:34+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2024/06/south-of-midnight-xbox-showcase-20242.jpg"
   },
   {
-   "title": "“Personne ne va acheter une Xbox à 800 $ juste pour y jouer” : l’absence de Gears of War E-Day sur PS5 critiquée",
-   "link": "https://www.xboxygen.com/News/377388-personne-ne-va-acheter-une-xbox-a-800-juste-pour-y-jouer-labsence-de-gears-of-war-e-day-sur-ps5-critiquee",
-   "date": "2026-12-08T09:27:44+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/08/gears-of-war-e-day-hdr.jpg"
+   "title": "Dans Rayman Legends Retold, un code caché permet de diffuser un message anti-IA placé en secret",
+   "link": "https://www.actugaming.net/dans-rayman-legends-retold-un-code-cache-permet-de-diffuser-un-message-anti-ia-place-en-secret-840910/",
+   "date": "2026-12-08T16:18:55+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/06/rayman-legends-retold-pre-beta-broll-screenshot.jpg"
   },
   {
-   "title": "Age of Empires : après son arrivée chez Activision, World’s Edge change de direction et prépare les 30 ans de la saga",
-   "link": "https://www.xboxygen.com/News/377410-age-of-empires-apres-son-arrivee-chez-activision-worlds-edge-change-de-direction-et-prepare-les-30-ans-de-la-saga",
-   "date": "2026-12-08T09:04:44+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/07/Age-of-Empires-III-Definitive-Edition-The-Baltic-Powers.jpg"
+   "title": "Test : Dragon Quest Monsters : Le Royaume de Boisflétri – Deux pas en avant, un pas en arrière ?",
+   "link": "https://www.actugaming.net/test-dragon-quest-monsters-le-royaume-de-boisfletri-review-839133/",
+   "date": "2026-12-08T15:30:11+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/12/DragonQuestMonsters4.jpeg"
   },
   {
-   "title": "Back 4 Blood 2 apparaît sur SteamDB juste avant les Game Awards, et ce n’est peut-être pas un hasard",
-   "link": "https://www.xboxygen.com/News/377394-back-4-blood-2-apparait-sur-steamdb-juste-avant-les-game-awards-et-ce-nest-peut-etre-pas-un-hasard",
-   "date": "2026-12-08T08:42:33+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2024/11/back-4-blood-.jpg"
+   "title": "Des images du projet de remake de Star Wars KOTOR par Aspyr auraient fait surface",
+   "link": "https://www.actugaming.net/des-images-du-projet-de-remake-de-star-wars-kotor-par-aspyr-auraient-fait-surface-840905/",
+   "date": "2026-12-08T14:27:26+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2021/09/Star-Wars_-Knights-of-the-Old-Republic-Remake-illu.jpg"
   },
   {
-   "title": "Test – Storage Hunter Simulator – À vendre en l’état",
-   "link": "https://www.xboxygen.com/Tests/377121-test-storage-hunter-simulator-a-vendre-en-letat",
-   "date": "2026-12-08T08:01:00+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/a191f61ddcfee4a98aee15d76f7c4d4625191f0396422876.jpg"
-  },
-  {
-   "title": "Xbox Game Pass : 2 nouveaux jeux débarquent aujourd’hui, dont le GTA-like The Precinct",
-   "link": "https://www.xboxygen.com/News/377385-xbox-game-pass-2-nouveaux-jeux-debarquent-aujourdhui-dont-le-gta-like-the-precinct",
-   "date": "2026-12-08T07:03:33+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2023/06/The-Precinct-2.jpg"
-  },
-  {
-   "title": "GTA 6 : les 55 trophées et succès, guide du platine et solutions",
-   "link": "https://www.xboxygen.com/News/374589-gta-6-la-liste-complete-des-55-succes-et-trophees-et-comment-les-debloquer",
-   "date": "2026-12-07T21:36:56+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/11/gta-6-succes-trophees-platine.jpg"
-  },
-  {
-   "title": "GTA 6 pourrait rapporter des millions de plus, mais Rockstar refuse de céder aux annonceurs",
-   "link": "https://www.xboxygen.com/News/377371-gta-6-pourrait-rapporter-des-millions-de-plus-mais-rockstar-refuse-de-ceder-aux-annonceurs",
-   "date": "2026-12-07T20:36:24+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/gta-6-pub-coca.jpg"
-  },
-  {
-   "title": "Pas de BlizzCon en 2027, mais Blizzard donne déjà rendez-vous aux joueurs en novembre 2028",
-   "link": "https://www.xboxygen.com/News/377368-pas-de-blizzcon-en-2027-mais-blizzard-donne-deja-rendez-vous-aux-joueurs-en-novembre-2028",
-   "date": "2026-12-07T20:17:25+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/blizzcon-2028.jpg"
+   "title": "Onimusha: Way of the Sword passe le cap des deux millions de ventes depuis sa sortie",
+   "link": "https://www.actugaming.net/onimusha-way-of-the-sword-passe-le-cap-des-deux-millions-de-ventes-depuis-sa-sortie-840901/",
+   "date": "2026-12-08T14:09:59+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/08/onimusha-way-of-the-sword-preview-2-illu.jpg"
   },
   {
    "title": "Paniers de basket de Lummox GTA 6 : où trouver les 5 paniers ?",
@@ -615,48 +657,6 @@
    "date": "2026-12-08T11:38:20+00:00",
    "source": "ActuGaming",
    "image": "https://static.actugaming.net/media/2026/12/emplacement-paniers-basket-mariana-gta-6-32.jpg"
-  },
-  {
-   "title": "Arkheron : Deux semaines après son lancement en accès anticipé, le jeu est abandonné et le studio ferme ses portes",
-   "link": "https://www.actugaming.net/arkheron-deux-semaines-apres-son-lancement-en-acces-anticipe-le-jeu-est-abandonne-et-le-studio-ferme-ses-portes-840860/",
-   "date": "2026-12-08T10:37:34+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2025/09/Arkheron-7.jpeg"
-  },
-  {
-   "title": "Le PlayStation Portal se met à jour avec des options pour que vos enfants puissent jouer en toute sécurité",
-   "link": "https://www.actugaming.net/le-playstation-portal-se-met-a-jour-avec-des-options-pour-que-vos-enfants-puissent-jouer-en-toute-securite-840854/",
-   "date": "2026-12-08T10:16:09+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/playstation-portal.webp"
-  },
-  {
-   "title": "Game Awards : Les 5 nommés dans la catégorie du choix du public ont été sélectionnés, et sans surprise, on y retrouve un gacha",
-   "link": "https://www.actugaming.net/game-awards-les-5-nommes-dans-la-categorie-du-choix-du-publics-ont-ete-selectionnes-et-sans-surprise-on-y-retrouve-un-gacha-840850/",
-   "date": "2026-12-08T10:05:13+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2024/11/The-Game-Awards.jpg"
-  },
-  {
-   "title": "Après une édition couronnée de succès, la BlizzCon reviendra… mais en 2028",
-   "link": "https://www.actugaming.net/apres-une-edition-couronnee-de-succes-la-blizzcon-reviendra-mais-en-2028-840842/",
-   "date": "2026-12-08T09:51:06+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2020/05/blizzcon-2020.jpg"
-  },
-  {
-   "title": "Ananta : Le free-to-play dévoile du gameplay sur PS5 à un mois de sa sortie",
-   "link": "https://www.actugaming.net/ananta-le-free-to-play-devoile-du-gameplay-sur-ps5-a-un-mois-de-sa-sortie-840834/",
-   "date": "2026-12-08T09:34:53+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/Ananta.webp"
-  },
-  {
-   "title": "Back 4 Blood 2 apparaît dans un listing et semble être sur le point d’être annoncé",
-   "link": "https://www.actugaming.net/back-4-blood-2-apparait-dans-un-listing-et-semble-etre-sur-le-point-detre-annonce-840825/",
-   "date": "2026-12-08T09:15:20+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2020/12/Back-4-Blood-Stinger.jpg"
   }
  ]
 }
