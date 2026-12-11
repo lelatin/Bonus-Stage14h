@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:41:23+00:00",
+ "updated": "2026-12-11T21:47:42+00:00",
  "sources": [
   {
    "name": "Loudic",
@@ -42,6 +42,39 @@
  ],
  "articles": [
   {
+   "title": "Je vous dis tout sur le nouveau FromSoft, PRISONER’S VIGIL",
+   "link": "https://www.youtube.com/watch?v=jP2R5uEIR4Y",
+   "date": "2026-12-11T18:46:37Z",
+   "source": "Loudic",
+   "category": "Découverte & avis",
+   "video": "jP2R5uEIR4Y",
+   "image": "https://i.ytimg.com/vi/jP2R5uEIR4Y/hq720.jpg",
+   "duration": 696,
+   "views": 1731
+  },
+  {
+   "title": "ABSOLUMENT IMMENSE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #2",
+   "link": "https://www.youtube.com/watch?v=7HanjlZBWAI",
+   "date": "2026-12-11T16:46:39Z",
+   "source": "At0mium",
+   "category": "Découverte & avis",
+   "video": "7HanjlZBWAI",
+   "image": "https://i.ytimg.com/vi/7HanjlZBWAI/hq720.jpg",
+   "duration": 5998,
+   "views": 3617
+  },
+  {
+   "title": "TANKRAT : Des Boss géants, des Tanks, du Loot et je trouve ça cool !",
+   "link": "https://www.youtube.com/watch?v=n9K4q7qJNBM",
+   "date": "2026-12-11T09:00:32Z",
+   "source": "Playmoo",
+   "category": "Découverte & avis",
+   "video": "n9K4q7qJNBM",
+   "image": "https://i.ytimg.com/vi/n9K4q7qJNBM/hq720.jpg",
+   "duration": 4694,
+   "views": 2731
+  },
+  {
    "title": "LE MONT DE L'EMPRISONNEMENT | Phantom Blade Zero - LET'S PLAY FR #20",
    "link": "https://www.youtube.com/watch?v=1wi6dAdG3cc",
    "date": "2026-12-10T18:33:26Z",
@@ -50,7 +83,7 @@
    "video": "1wi6dAdG3cc",
    "image": "https://i.ytimg.com/vi/1wi6dAdG3cc/hq720.jpg",
    "duration": 4860,
-   "views": 5218
+   "views": 8465
   },
   {
    "title": "Doit-on BRÛLER les data centers ?",
@@ -61,7 +94,7 @@
    "video": "N5z_ummOOyk",
    "image": "https://i.ytimg.com/vi/N5z_ummOOyk/hq720.jpg",
    "duration": 6450,
-   "views": 4937
+   "views": 6064
   },
   {
    "title": "DÉCOUVREZ ENFIN XENOBLADE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #1",
@@ -72,7 +105,7 @@
    "video": "asZDdxMlfQI",
    "image": "https://i.ytimg.com/vi/asZDdxMlfQI/hq720.jpg",
    "duration": 5838,
-   "views": 27800
+   "views": 31421
   },
   {
    "title": "PHANTOM BLADE ZERO | #FIN : La fin de l'aventure avec le 100% en poche !",
@@ -83,7 +116,7 @@
    "video": "XwAmsV6uYqo",
    "image": "https://i.ytimg.com/vi/XwAmsV6uYqo/hq720.jpg",
    "duration": 6336,
-   "views": 2942
+   "views": 3225
   },
   {
    "title": "Crusader Kings 3, IA générative et crise chez Paradox",
@@ -94,7 +127,7 @@
    "video": "TJENi6dd5-M",
    "image": "https://i.ytimg.com/vi/TJENi6dd5-M/hq720.jpg",
    "duration": 1786,
-   "views": 16978
+   "views": 18372
   },
   {
    "title": "ABATTRE LA FOUDRE | Phantom Blade Zero - LET'S PLAY FR #19",
@@ -105,7 +138,7 @@
    "video": "oQHdh0KkZLY",
    "image": "https://i.ytimg.com/vi/oQHdh0KkZLY/hq720.jpg",
    "duration": 5372,
-   "views": 11011
+   "views": 11365
   },
   {
    "title": "GUNS of ESCHATON : La 1ère Heure et demie du jeu complet !",
@@ -116,7 +149,7 @@
    "video": "NEXn4-ViDZw",
    "image": "https://i.ytimg.com/vi/NEXn4-ViDZw/hq720.jpg",
    "duration": 5711,
-   "views": 6865
+   "views": 7113
   },
   {
    "title": "LA CHUTE DE DRACULA | Castlevania Belmont's Curse - LET'S PLAY FR #11",
@@ -127,7 +160,7 @@
    "video": "OnpL8Wkp8nE",
    "image": "https://i.ytimg.com/vi/OnpL8Wkp8nE/hq720.jpg",
    "duration": 2566,
-   "views": 13916
+   "views": 14193
   },
   {
    "title": "VERTIGE SUR LE LAC | Phantom Blade Zero - LET'S PLAY FR #18",
@@ -138,7 +171,7 @@
    "video": "vP1B88-B0l4",
    "image": "https://i.ytimg.com/vi/vP1B88-B0l4/hq720.jpg",
    "duration": 4936,
-   "views": 12039
+   "views": 12168
   },
   {
    "title": "PHANTOM BLADE ZERO | #17 : La Forêt Rouge enneigée & Boss Yucong Marionnette déformée",
@@ -149,7 +182,7 @@
    "video": "95F3cLetS1c",
    "image": "https://i.ytimg.com/vi/95F3cLetS1c/hq720.jpg",
    "duration": 5114,
-   "views": 3236
+   "views": 3285
   },
   {
    "title": "GTA VI : nos avis après 250h de jeu (cumulées 🧠)",
@@ -160,7 +193,7 @@
    "video": "I7iUpLhfm70",
    "image": "https://i.ytimg.com/vi/I7iUpLhfm70/hq720.jpg",
    "duration": 9595,
-   "views": 44628
+   "views": 45687
   },
   {
    "title": "LA FIN DE TWILIGHT PRINCESS | The Legend of Zelda Twilight Princess - LET'S PLAY FR #16",
@@ -171,7 +204,7 @@
    "video": "l9DJZ9TKXj0",
    "image": "https://i.ytimg.com/vi/l9DJZ9TKXj0/hq720.jpg",
    "duration": 4506,
-   "views": 16672
+   "views": 16882
   },
   {
    "title": "L'atypique GUNS of ESCHATON n'est pas un Souls Like à mettre entre toutes les mains (Test PC)",
@@ -182,7 +215,7 @@
    "video": "ggmmNDaTptM",
    "image": "https://i.ytimg.com/vi/ggmmNDaTptM/hq720.jpg",
    "duration": 1162,
-   "views": 34134
+   "views": 34970
   },
   {
    "title": "ILS N'ONT AUCUNE LIMITE | Phantom Blade Zero - LET'S PLAY FR #17",
@@ -193,7 +226,7 @@
    "video": "VLroqFY_sU0",
    "image": "https://i.ytimg.com/vi/VLroqFY_sU0/hq720.jpg",
    "duration": 3504,
-   "views": 12792
+   "views": 12905
   },
   {
    "title": "PHANTOM BLADE ZERO | #16 : Domaine Illusoire, Boss Yuding & Lei Dang Le Canon Tigre",
@@ -204,7 +237,7 @@
    "video": "8mDWxjsskuU",
    "image": "https://i.ytimg.com/vi/8mDWxjsskuU/hq720.jpg",
    "duration": 10776,
-   "views": 3479
+   "views": 3549
   },
   {
    "title": "CE BOSS EST MAGISTRAL | The Legend of Zelda Twilight Princess - LET'S PLAY FR #15",
@@ -215,7 +248,7 @@
    "video": "ZOvZcMWHCPk",
    "image": "https://i.ytimg.com/vi/ZOvZcMWHCPk/hq720.jpg",
    "duration": 4268,
-   "views": 12302
+   "views": 12382
   },
   {
    "title": "LA CITÉ CÉLESTE | The Legend of Zelda Twilight Princess - LET'S PLAY FR #14",
@@ -226,7 +259,7 @@
    "video": "KtgcYD8fRBs",
    "image": "https://i.ytimg.com/vi/KtgcYD8fRBs/hq720.jpg",
    "duration": 5938,
-   "views": 14873
+   "views": 14981
   },
   {
    "title": "Valve est dans la bouillie jusqu'au genoux",
@@ -237,18 +270,7 @@
    "video": "5VQbUHgKTIk",
    "image": "https://i.ytimg.com/vi/5VQbUHgKTIk/hq720.jpg",
    "duration": 1487,
-   "views": 28433
-  },
-  {
-   "title": "LE MEILLEUR BOSS DU JEU ? | Phantom Blade Zero - LET'S PLAY FR #16",
-   "link": "https://www.youtube.com/watch?v=Q58YDD3EpmA",
-   "date": "2026-12-02T11:47:17Z",
-   "source": "At0mium",
-   "category": "Découverte & avis",
-   "video": "Q58YDD3EpmA",
-   "image": "https://i.ytimg.com/vi/Q58YDD3EpmA/hq720.jpg",
-   "duration": 3530,
-   "views": 13754
+   "views": 28582
   },
   {
    "title": "PHANTOM BLADE ZERO | #15 : Quai du Lac Gelé & Boss Maître épéiste du Blizzard",
@@ -259,7 +281,7 @@
    "video": "gCPsKR10uC8",
    "image": "https://i.ytimg.com/vi/gCPsKR10uC8/hq720.jpg",
    "duration": 5648,
-   "views": 3387
+   "views": 3410
   },
   {
    "title": "10 Jeux vidéo 🎮️ À Surveiller en DÉCEMBRE 2026 | #WISHLIST",
@@ -270,7 +292,7 @@
    "video": "A2V3a8UfAC8",
    "image": "https://i.ytimg.com/vi/A2V3a8UfAC8/hq720.jpg",
    "duration": 908,
-   "views": 27061
+   "views": 27230
   },
   {
    "title": "PHANTOM BLADE ZERO | #14 : Mont de l'Emprisonnement (part2) Boss Huangxing & Marionnette Charognarde",
@@ -281,7 +303,7 @@
    "video": "cm-ZvQ6xa_Q",
    "image": "https://i.ytimg.com/vi/cm-ZvQ6xa_Q/hq720.jpg",
    "duration": 6582,
-   "views": 3358
+   "views": 3368
   },
   {
    "title": "Ces jeux n'ont pas peur de GTA VI 💌",
@@ -292,7 +314,7 @@
    "video": "ir82ET8JWbA",
    "image": "https://i.ytimg.com/vi/ir82ET8JWbA/hq720.jpg",
    "duration": 5523,
-   "views": 26634
+   "views": 26698
   },
   {
    "title": "Actus Rétro 🕹️EA Classics, TheA1200 ou Egg Console",
@@ -303,7 +325,7 @@
    "video": "tAWiZq0tik4",
    "image": "https://i.ytimg.com/vi/tAWiZq0tik4/hq720.jpg",
    "duration": 3756,
-   "views": 19031
+   "views": 19093
   },
   {
    "title": "PHANTOM BLADE ZERO | #13 : Lac Meigu (part2), Mont de l'Emprisonnement (part1) & Boss Zhu Yuan",
@@ -314,7 +336,7 @@
    "video": "tj837oAIcp4",
    "image": "https://i.ytimg.com/vi/tj837oAIcp4/hq720.jpg",
    "duration": 6598,
-   "views": 3049
+   "views": 3073
   },
   {
    "title": "PHANTOM BLADE ZERO | #12 : Lac Meigu (part1), Boss Yan Qiansui, Archer Borgne & Acolyte Guhe",
@@ -325,7 +347,7 @@
    "video": "tAaWZemg6iI",
    "image": "https://i.ytimg.com/vi/tAaWZemg6iI/hq720.jpg",
    "duration": 7730,
-   "views": 3392
+   "views": 3429
   },
   {
    "title": "Unreal Engine 6 : la clé de bras géante d'Epic Games",
@@ -336,18 +358,7 @@
    "video": "_D6bi_M2tHo",
    "image": "https://i.ytimg.com/vi/_D6bi_M2tHo/hq720.jpg",
    "duration": 1568,
-   "views": 37973
-  },
-  {
-   "title": "PHANTOM BLADE ZERO | #11 : Campement du Mandat (part2), Boss Disciples 7 étoiles & Yubi Marionnette",
-   "link": "https://www.youtube.com/watch?v=o6ehnvH_y4M",
-   "date": "2026-11-24T16:00:02Z",
-   "source": "Playmoo",
-   "category": "Découverte & avis",
-   "video": "o6ehnvH_y4M",
-   "image": "https://i.ytimg.com/vi/o6ehnvH_y4M/hq720.jpg",
-   "duration": 6653,
-   "views": 3774
+   "views": 38042
   },
   {
    "title": "Pourquoi l'Allemagne ADORE les jeux de simulation ?",
@@ -358,7 +369,7 @@
    "video": "hhzLlmXwL2A",
    "image": "https://i.ytimg.com/vi/hhzLlmXwL2A/hq720.jpg",
    "duration": 405,
-   "views": 11107
+   "views": 11124
   },
   {
    "title": "Queen's Domain est l'un de nos jeux de l'année",
@@ -369,7 +380,7 @@
    "video": "QHUUUZvB7Mk",
    "image": "https://i.ytimg.com/vi/QHUUUZvB7Mk/hq720.jpg",
    "duration": 5594,
-   "views": 35660
+   "views": 35741
   },
   {
    "title": "RESONANCE est l'œuvre somme de FINAL FANTASY !",
@@ -380,7 +391,7 @@
    "video": "Ypn58CkxgPo",
    "image": "https://i.ytimg.com/vi/Ypn58CkxgPo/hq720.jpg",
    "duration": 1143,
-   "views": 27998
+   "views": 28003
   },
   {
    "title": "VALOR MORTIS est un Souls-Like UNIQUE en son genre !",
@@ -391,7 +402,7 @@
    "video": "32icze8rd0Q",
    "image": "https://i.ytimg.com/vi/32icze8rd0Q/hq720.jpg",
    "duration": 1056,
-   "views": 47602
+   "views": 47621
   },
   {
    "title": "DRAGON'S DOGMA 2 Dark Arisen mérite tout votre AMOUR !",
@@ -402,7 +413,7 @@
    "video": "GAb2HD9FhaY",
    "image": "https://i.ytimg.com/vi/GAb2HD9FhaY/hq720.jpg",
    "duration": 1198,
-   "views": 39404
+   "views": 39430
   },
   {
    "title": "ACE COMBAT 8 est une addiction, mais j'en attendais BIEN plus...",
@@ -413,7 +424,7 @@
    "video": "XI0jf-9qI3I",
    "image": "https://i.ytimg.com/vi/XI0jf-9qI3I/hq720.jpg",
    "duration": 1161,
-   "views": 17434
+   "views": 17450
   },
   {
    "title": "L'HISTOIRE de CONTROL • Analyse et explications",
@@ -424,7 +435,7 @@
    "video": "XGVP42-Xt_g",
    "image": "https://i.ytimg.com/vi/XGVP42-Xt_g/hq720.jpg",
    "duration": 4114,
-   "views": 64658
+   "views": 64684
   },
   {
    "title": "Le jeu le plus BRILLANT de l'année",
@@ -435,7 +446,7 @@
    "video": "DJDS_3Hawww",
    "image": "https://i.ytimg.com/vi/DJDS_3Hawww/hq720.jpg",
    "duration": 1088,
-   "views": 8830
+   "views": 8837
   },
   {
    "title": "ONIMUSHA: WAY OF THE SWORD est aussi fascinant que désolant...",
@@ -446,7 +457,7 @@
    "video": "e8gZl76KMn8",
    "image": "https://i.ytimg.com/vi/e8gZl76KMn8/hq720.jpg",
    "duration": 1166,
-   "views": 18054
+   "views": 18056
   },
   {
    "title": "A Plague Tale Resonance, la SURPRISE du chef !",
@@ -457,7 +468,7 @@
    "video": "r7IcKcDcwA4",
    "image": "https://i.ytimg.com/vi/r7IcKcDcwA4/hq720.jpg",
    "duration": 1092,
-   "views": 9341
+   "views": 9342
   },
   {
    "title": "Mon avis rapide sur la TARNISHED EDITION d'Elden Ring !",
@@ -468,195 +479,184 @@
    "video": "KIj1zw0h0d4",
    "image": "https://i.ytimg.com/vi/KIj1zw0h0d4/hq720.jpg",
    "duration": 737,
-   "views": 27874
-  },
-  {
-   "title": "MORTAL SHELL 2 est à deux doigts de la PERFECTION !",
-   "link": "https://www.youtube.com/watch?v=5SqebwyVtcs",
-   "date": "2026-08-17T13:30:18Z",
-   "source": "Loudic",
-   "category": "Découverte & avis",
-   "video": "5SqebwyVtcs",
-   "image": "https://i.ytimg.com/vi/5SqebwyVtcs/hq720.jpg",
-   "duration": 1315,
-   "views": 48457
+   "views": 27878
   }
  ],
  "news": [
   {
-   "title": "Conférence Game Awards 2026 : le résumé COMPLET des 52 annonces et jeux Xbox",
-   "link": "https://www.xboxygen.com/News/377687-conference-game-awards-2026-le-resume-complet-des-52-annonces-et-jeux-xbox",
-   "date": "2026-12-11T04:38:08+00:00",
+   "title": "Finalement, Star Wars KOTOR Remake ne semble pas du tout prévu dans le Xbox Game Pass à sa sortie",
+   "link": "https://www.xboxygen.com/News/378275-finalement-star-wars-kotor-remake-ne-semble-pas-du-tout-prevu-dans-le-xbox-game-pass-a-sa-sortie",
+   "date": "2026-12-11T16:51:28+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/game-awards-resume-recap.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-Leak-9.jpg"
   },
   {
-   "title": "Injustice 3 est enfin officiel, les créateurs de Mortal Kombat dévoilent leur nouveau jeu de combat",
-   "link": "https://www.xboxygen.com/News/377855-injustice-3-est-enfin-officiel-les-createurs-de-mortal-kombat-devoilent-leur-nouveau-jeu-de-combat",
-   "date": "2026-12-11T04:24:05+00:00",
+   "title": "Star Wars KOTOR Remake réserve des surprises même à ceux qui connaissent le jeu par cœur",
+   "link": "https://www.xboxygen.com/News/378261-star-wars-kotor-remake-reserve-des-surprises-meme-a-ceux-qui-connaissent-le-jeu-par-coeur",
+   "date": "2026-12-11T16:21:15+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Injustice-3.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-Leak-2.jpg"
   },
   {
-   "title": "GOTY 2026 Game Awards : qui sont les jeux gagnants ? La liste complète !",
-   "link": "https://www.xboxygen.com/News/377671-goty-2026-game-awards-qui-sont-les-jeux-gagnants-la-liste-complete",
-   "date": "2026-12-11T04:19:07+00:00",
+   "title": "Le TPS solo Crossfire en met plein les yeux et dévoile ses terrifiants ennemis aux Game Awards",
+   "link": "https://www.xboxygen.com/News/378257-le-tps-solo-crossfire-en-met-plein-les-yeux-et-devoile-ses-terrifiants-ennemis-aux-game-awards",
+   "date": "2026-12-11T15:45:38+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2025/11/Game-Awards-2025.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Crossfire.jpg"
   },
   {
-   "title": "Star Wars KOTOR Remake sort enfin de l’ombre après 5 ans d’attente et confirme son arrivée sur Xbox",
-   "link": "https://www.xboxygen.com/News/343665-star-wars-kotor-remake-cest-officiel-le-jeu-nest-plus-une-exclusivite-ps5-et-arrivera-day-one-dans-le-xbox-game-pass",
-   "date": "2026-12-11T04:13:42+00:00",
+   "title": "Shinji Mikami est de retour : le créateur de Resident Evil dévoile trois jeux inédits aux Game Awards",
+   "link": "https://www.xboxygen.com/News/378254-shinji-mikami-est-de-retour-le-createur-de-resident-evil-devoile-trois-jeux-inedits-aux-game-awards",
+   "date": "2026-12-11T15:23:03+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-Leak-5.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Shinji-Mikami.jpg"
   },
   {
-   "title": "Forza Horizon 6 dévoile sa plus grosse extension au Japon et de nombreuses nouveautés gratuites",
-   "link": "https://www.xboxygen.com/News/376199-forza-horizon-6-devoile-sa-plus-grosse-extension-au-japon-et-de-nombreuses-nouveautes-gratuites",
-   "date": "2026-12-11T04:13:01+00:00",
+   "title": "The Witcher 4 : la bande-annonce en VF est disponible, découvrez la voix française de Lady Gaga",
+   "link": "https://www.xboxygen.com/News/378249-the-witcher-4-la-bande-annonce-en-vf-est-disponible-decouvrez-la-voix-francaise-de-lady-gaga",
+   "date": "2026-12-11T14:51:37+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/11/Forza-Horizon-6-Racers-Paradise.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/The-Witcher-4-Lady-Gaga-fr.jpg"
   },
   {
-   "title": "Le Seigneur des Anneaux : les créateurs de Tomb Raider annoncent un jeu consacré à Legolas",
-   "link": "https://www.xboxygen.com/News/378110-le-seigneur-des-anneaux-les-createurs-de-tomb-raider-annoncent-un-jeu-consacre-a-legolas",
-   "date": "2026-12-11T04:01:36+00:00",
+   "title": "Test – GTA 6 – Quand Rockstar réalise le casse du siècle",
+   "link": "https://www.xboxygen.com/Tests/377650-test-gta-6-quand-rockstar-realise-le-casse-du-siecle",
+   "date": "2026-12-11T14:45:43+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/The-Lord-of-the-Rings-Legolas.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/06/GTA-6-cover-art-2.jpg"
   },
   {
-   "title": "Resident Evil Veronica frappe fort aux Game Awards avec sa première vidéo de gameplay",
-   "link": "https://www.xboxygen.com/News/376195-resident-evil-veronica-frappe-fort-aux-game-awards-avec-sa-premiere-video-de-gameplay",
-   "date": "2026-12-11T03:57:58+00:00",
+   "title": "Resident Evil Requiem dévoile son DLC aux Game Awards : une nouvelle histoire se prépare",
+   "link": "https://www.xboxygen.com/News/377474-resident-evil-requiem-devoile-son-dlc-aux-game-awards-une-nouvelle-histoire-se-prepare",
+   "date": "2026-12-11T13:21:53+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/resident-evil-code-veronica.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/resident-evil-requiem-echoes-of-spencer-dlc.jpg"
   },
   {
-   "title": "Persona 6 sort presque de l’ombre : ATLUS dévoile un teasing aux Game Awards",
-   "link": "https://www.xboxygen.com/News/376592-persona-6-sort-presque-de-lombre-atlus-devoile-un-teasing-aux-game-awards",
-   "date": "2026-12-11T03:49:00+00:00",
+   "title": "Appel au boycott de Xbox aux Game Awards : Microsoft répond, retour sur les faits",
+   "link": "https://www.xboxygen.com/News/378216-xbox-boycott-bds-microsoft-reaction-game-awards-2026",
+   "date": "2026-12-11T12:05:26+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/persona-6-trailer.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/xbox-boycott-BDS.jpg"
   },
   {
-   "title": "FromSoftware dévoile son plus gros Armored Core, avec de la coopération et du crossplay !",
-   "link": "https://www.xboxygen.com/News/378089-fromsoftware-devoile-son-plus-gros-armored-core-avec-de-la-cooperation-et-du-crossplay",
-   "date": "2026-12-11T03:40:14+00:00",
+   "title": "GTA 6 : sacré jeu de l’année, Rockstar envoie un message fort à l’industrie du jeu vidéo",
+   "link": "https://www.xboxygen.com/News/378211-gta-6-rockstar-jeux-solo-game-awards-2026",
+   "date": "2026-12-11T11:36:02+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Armored-Core-Prisoner-Vigil.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/gta-6-lucia-jason-baiser.jpg"
   },
   {
-   "title": "Judas revient aux Game Awards avec une nouvelle bande-annonce après plusieurs années de discrétion",
-   "link": "https://www.xboxygen.com/News/376621-judas-revient-aux-game-awards-avec-une-nouvelle-bande-annonce-apres-plusieurs-annees-de-discretion",
-   "date": "2026-12-11T03:40:08+00:00",
+   "title": "Le créateur de Mass Effect profite des Game Awards pour appeler à sauver la franchise",
+   "link": "https://www.xboxygen.com/News/378208-le-createur-de-mass-effect-profite-des-game-awards-pour-appeler-a-sauver-la-franchise",
+   "date": "2026-12-11T11:25:53+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2025/08/judas-game-keyart.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/11/mass-effect-shepard.webp"
   },
   {
-   "title": "Cyberpunk 2077 : Netflix accueillera une nouvelle série d’anthologie avec le retour de Johnny Silverhand !",
-   "link": "https://www.xboxygen.com/News/378088-cyberpunk-2077-netflix-accueillera-une-nouvelle-serie-danthologie-avec-le-retour-de-johnny-silverhand",
-   "date": "2026-12-11T03:31:03+00:00",
+   "title": "Halo, Warcraft, Little Nightmares… Secret Level dévoile les 10 jeux de sa saison 2",
+   "link": "https://www.xboxygen.com/News/378203-halo-warcraft-little-nightmares-secret-level-devoile-les-10-jeux-de-sa-saison-2",
+   "date": "2026-12-11T11:06:20+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Cyberpunk-Night-City-Stories.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/secret-level-saison-2-halo.jpg"
   },
   {
-   "title": "Guilty Gear -Strive- : un nouveau crossover annoncé aux Game Awards",
-   "link": "https://www.xboxygen.com/News/376970-guilty-gear-strive-un-nouveau-crossover-annonce-aux-game-awards",
-   "date": "2026-12-11T03:17:06+00:00",
+   "title": "The Witcher 4 : CD Projekt confirme que le jeu proposera deux mondes ouverts",
+   "link": "https://www.xboxygen.com/News/378189-the-witcher-4-cd-projekt-confirme-que-le-jeu-proposera-deux-mondes-ouverts",
+   "date": "2026-12-11T07:47:42+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/guilty-gears-ragna.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/06/the-witcher-4-gameplay-demo-presentation.jpg"
   },
   {
-   "title": "Spyro: A Realm Beyond revient en force aux Game Awards avec une date de sortie et un nouveau trailer",
-   "link": "https://www.xboxygen.com/News/376184-spyro-a-realm-beyond-revient-en-force-aux-game-awards-avec-une-date-de-sortie-et-un-nouveau-trailer",
-   "date": "2026-12-11T03:10:07+00:00",
+   "title": "The Witcher 4 : Lady Gaga incarne un monstre que même les fans de la saga ne connaissent pas",
+   "link": "https://www.xboxygen.com/News/378185-the-witcher-4-lady-gaga-incarne-un-monstre-que-meme-les-fans-de-la-saga-ne-connaissent-pas",
+   "date": "2026-12-11T06:29:49+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/09/spyro-a-relam-beayond.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/lady-gaga-witcher-4-vilain.jpg"
   },
   {
-   "title": "Surprise, It Takes Two s’offre une suite ! Hazelight dévoile It Takes Another Two",
-   "link": "https://www.xboxygen.com/News/378072-surprise-it-takes-two-soffre-une-suite-hazelight-devoile-it-takes-another-two",
-   "date": "2026-12-11T03:06:12+00:00",
+   "title": "Clair Obscur: Expedition 33 : 80 000 places au Stade de France pour le plus grand concert de jeu vidéo de l’histoire",
+   "link": "https://www.xboxygen.com/News/378174-clair-obscur-expedition-33-80-000-places-au-stade-de-france-pour-le-plus-grand-concert-de-jeu-video-de-lhistoire",
+   "date": "2026-12-11T05:40:35+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/it-takes-another-two.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/clair-obscur-concert-stade-france-grand-finale.jpg"
   },
   {
-   "title": "Back 4 Blood 2 est officiel : les zombies reviennent dans une première vidéo de gameplay",
-   "link": "https://www.xboxygen.com/News/377471-back-4-blood-2-est-officiel-les-zombies-reviennent-dans-une-premiere-video-de-gameplay",
-   "date": "2026-12-11T03:02:53+00:00",
+   "title": "Game Awards 2026 : regardez le replay intégral de la conférence ici !",
+   "link": "https://www.xboxygen.com/News/377660-game-awards-2026-direct",
+   "date": "2026-12-11T05:00:00+00:00",
    "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Back-4-Blood-2.jpg"
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/12/game-awards-conference-direct.jpg"
   },
   {
-   "title": "Avant le retour de BioShock, Judas sortira en 2027 et nous demandera de nous faire des amis (et des ennemis)",
-   "link": "https://www.actugaming.net/avant-le-retour-de-bioshock-judas-sortira-en-2027-et-nous-demandera-de-nous-faire-des-amis-et-des-ennemis-841737/",
-   "date": "2026-12-11T04:32:45+00:00",
+   "title": "Final Fantasy VII Revelation : Voici le matos dont vous aurez besoin pour faire tourner le jeu sur votre PC",
+   "link": "https://www.actugaming.net/final-fantasy-vii-revelation-voici-le-matos-dont-vous-aurez-besoin-pour-faire-tourner-le-jeu-sur-votre-pc-841971/",
+   "date": "2026-12-11T18:18:17+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2022/12/judas-screenshot-09.12.2022-1.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/final-fantasy-vii-revelation-1.jpg"
   },
   {
-   "title": "Nekome: Nazi Hunter montre en vidéo toute la créativité permise pour se débarrasser des ennemis",
-   "link": "https://www.actugaming.net/nekome-nazi-hunter-montre-video-creativite-permise-pour-debarrasser-ennemis-841431/",
-   "date": "2026-12-11T04:30:09+00:00",
+   "title": "GTA 6 devient techniquement le jeu le plus titré des Game Awards, mais en trichant un peu",
+   "link": "https://www.actugaming.net/gta-6-devient-techniquement-le-jeu-le-plus-titre-des-game-awards-mais-en-trichant-un-peu-841967/",
+   "date": "2026-12-11T17:48:21+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/06/nekome-nazi-hunter-official-screenshot-1.jpg"
+   "image": "https://static.actugaming.net/media/2026/08/gta-6-jason-lucia-3.jpg"
   },
   {
-   "title": "Crossfire, le TPS des anciens de Naughty Dog, sortira en 2027 et dévoile sa dimension science-fiction",
-   "link": "https://www.actugaming.net/crossfire-le-tps-des-anciens-de-naughty-dog-sortira-en-2027-et-devoile-sa-dimension-science-fiction-841483/",
-   "date": "2026-12-11T04:26:27+00:00",
+   "title": "Avec le premier trailer de BioShock Memento Mori, son studio Lightkeeper veut vous faire douter et joue sur les théories",
+   "link": "https://www.actugaming.net/avec-le-premier-trailer-de-bioshock-memento-mori-son-studio-lightkeeper-veut-vous-faire-douter-et-joue-sur-les-theories-841958/",
+   "date": "2026-12-11T17:31:47+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/08/crossfire.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/bioshock-memento-mori.jpg"
   },
   {
-   "title": "Game Awards 2026 : Voici les gagnants dans chaque catégorie, qui a remporté le titre du meilleur jeu de l’année ?",
-   "link": "https://www.actugaming.net/game-awards-2026-voici-les-gagnants-841526/",
-   "date": "2026-12-11T04:13:21+00:00",
+   "title": "BioWare est peut-être mort, mais son ombre était partout sur les Game Awards",
+   "link": "https://www.actugaming.net/bioware-est-peut-etre-mort-mais-son-ombre-etait-partout-sur-les-game-awards-841951/",
+   "date": "2026-12-11T17:13:12+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2024/11/The-Game-Awards.jpg"
+   "image": "https://static.actugaming.net/media/2026/10/mass-effect-universe.jpg"
   },
   {
-   "title": "Injustice 3 marque le retour des jeux de combat DC, avec plein de nouveaux personnages et une date de sortie",
-   "link": "https://www.actugaming.net/injustice-3-marque-le-retour-des-jeux-de-combat-dc-avec-plein-de-nouveaux-personnages-et-une-date-de-sortie-841692/",
-   "date": "2026-12-11T04:08:47+00:00",
+   "title": "Honkai Star Rail : Tout ce qu’il faut savoir sur la version 4.8 et sur la collab avec Final Fantasy VII Revelation",
+   "link": "https://www.actugaming.net/honkai-star-rail-4-8-collaboration-final-fantasy-vii-version-5-0-841890/",
+   "date": "2026-12-11T17:08:44+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/Injustice-3.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/honkai-star-rail-zenless-zone-zero-4-8.jpg"
   },
   {
-   "title": "Dawnfire : un nouveau RPG d’action coloré annoncé aux Game Awards, avec une sortie prévue en 2027",
-   "link": "https://www.actugaming.net/dawnfire-annonce-rpg-colore-2027-841533/",
-   "date": "2026-12-11T03:55:13+00:00",
+   "title": "Clair Obscur: Expedition 33 annonce une ultime date pour son concert symphonique dans un lieu exceptionnel",
+   "link": "https://www.actugaming.net/clair-obscur-expedition-33-annonce-une-ultime-date-pour-son-concert-symphonique-dans-un-lieu-exceptionnel-841907/",
+   "date": "2026-12-11T14:38:33+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/dawnfire-screenshots-annonce-1.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/a-painted-symphony-clair-obscur-expedition-33-affiche2-scaled.jpg"
   },
   {
-   "title": "Back 4 Blood 2 est bien réel avec une date et un premier trailer détonnant",
-   "link": "https://www.actugaming.net/back-4-blood-2-est-bien-reel-avec-une-date-et-un-premier-trailer-detonnant-841634/",
-   "date": "2026-12-11T03:55:05+00:00",
+   "title": "Until Dawn 2 donne des nouvelles à quelques semaines de sa sortie avant un live dédié ce 12 décembre",
+   "link": "https://www.actugaming.net/until-dawn-2-donne-des-nouvelles-a-quelques-semaines-de-sa-sortie-avant-un-live-dedie-ce-12-decembre-841847/",
+   "date": "2026-12-11T13:07:59+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/Back-4-Blood-2-2.jpg"
+   "image": "https://static.actugaming.net/media/2026/09/until-dawn-2-vignette.jpg"
   },
   {
-   "title": "Pas assez occupé sur Tomb Raider, Crystal Dynamics travaille aussi sur un jeu Seigneur des Anneaux: Legolas",
-   "link": "https://www.actugaming.net/pas-assez-occupe-sur-tomb-raider-crystal-dynamics-travaille-aussi-sur-un-jeu-seigneur-des-anneaux-legolas-841623/",
-   "date": "2026-12-11T03:51:26+00:00",
+   "title": "The Witcher 4 : CD Projekt Red donne des infos sur le personnage de Lady Gaga, sur les régions du jeu et sur la relation Ciri-Geralt",
+   "link": "https://www.actugaming.net/the-witcher-4-cd-projekt-red-donne-des-infos-sur-le-personnage-de-lady-gaga-sur-les-regions-du-jeu-et-sur-la-relation-ciri-geralt-841875/",
+   "date": "2026-12-11T08:00:26+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/the-lord-of-the-rings-legolas-key-art.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/The-witcher-4.png"
   },
   {
-   "title": "Tomb Raider: Legacy of Atlantis refait un coucou pendant les Game Awards pour nous présenter son trailer de l’histoire",
-   "link": "https://www.actugaming.net/tomb-raider-legacy-of-atlantis-refait-un-coucou-pendant-les-game-awards-pour-nous-presenter-son-trailer-de-lhistoire-841534/",
-   "date": "2026-12-11T03:26:30+00:00",
+   "title": "God of War Laufey dévoile un nouveau trailer centré sur son histoire et les pouvoirs de Faye",
+   "link": "https://www.actugaming.net/god-of-war-laufey-trailer-histoire-pouvoirs-faye-841651/",
+   "date": "2026-12-11T07:30:23+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/tomb-raider-legacy-of-atlantis-nouvelles-images-1.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/god-of-war-laufey-game-awards.jpg"
   },
   {
-   "title": "Warrants: A Ready or Not Story, un spin-off solo qui s’inspire de l’une des meilleures missions de Call of Duty",
-   "link": "https://www.actugaming.net/warrants-a-ready-or-not-story-annonce-841361/",
-   "date": "2026-12-11T03:24:59+00:00",
+   "title": "Ace Attorney : Capcom annonce un nouvel épisode avec le retour de Phoenix Wright et du créateur de la licence",
+   "link": "https://www.actugaming.net/ace-attorney-next-chapter-annonce-841869/",
+   "date": "2026-12-11T07:10:13+00:00",
    "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/warrants-ready-or-not-story-key-art.jpg"
+   "image": "https://static.actugaming.net/media/2026/12/ace-attorney-next-chapter-annonce.jpg"
   }
  ]
 }
