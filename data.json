@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:26:22+00:00",
+ "updated": "2026-12-17T15:59:27+00:00",
  "sources": [
   {
    "name": "Loudic",
@@ -42,6 +42,17 @@
  ],
  "articles": [
   {
+   "title": "Comment travailler avec un géant du jeu vidéo ?",
+   "link": "https://www.youtube.com/watch?v=CzmSlwOVpWg",
+   "date": "2026-12-17T11:05:41Z",
+   "source": "Origami",
+   "category": "Découverte & avis",
+   "video": "CzmSlwOVpWg",
+   "image": "https://i.ytimg.com/vi/CzmSlwOVpWg/hq720.jpg",
+   "duration": 1947,
+   "views": 2667
+  },
+  {
    "title": "UN MYSTERIEUX INCONNU | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #4",
    "link": "https://www.youtube.com/watch?v=DPnzTOHFpgE",
    "date": "2026-12-15T17:35:29Z",
@@ -50,7 +61,7 @@
    "video": "DPnzTOHFpgE",
    "image": "https://i.ytimg.com/vi/DPnzTOHFpgE/hq720.jpg",
    "duration": 4297,
-   "views": 12057
+   "views": 12564
   },
   {
    "title": "GUNS of ESCHATON | #3 : La Ville de Hatchet & Boss Cheval de Fer",
@@ -61,7 +72,7 @@
    "video": "06cmf6uSs5U",
    "image": "https://i.ytimg.com/vi/06cmf6uSs5U/hq720.jpg",
    "duration": 5622,
-   "views": 2790
+   "views": 2946
   },
   {
    "title": "CE COMBAT EST HALLUCINANT | Phantom Blade Zero - LET'S PLAY FR #21",
@@ -72,7 +83,7 @@
    "video": "sr5iFLUphmY",
    "image": "https://i.ytimg.com/vi/sr5iFLUphmY/hq720.jpg",
    "duration": 3039,
-   "views": 10900
+   "views": 11165
   },
   {
    "title": "GUNS of ESCHATON | #2 : Terminons la zone du Désert oublié & Boss Œil Angélique",
@@ -83,7 +94,7 @@
    "video": "O0F4FO7EiGc",
    "image": "https://i.ytimg.com/vi/O0F4FO7EiGc/hq720.jpg",
    "duration": 4061,
-   "views": 4134
+   "views": 4157
   },
   {
    "title": "L'HEBDO 💌 Récap' Game Awards, Rayman Legends Retold et Escape the Baby Alarm",
@@ -94,7 +105,7 @@
    "video": "2Yjhzyhh32U",
    "image": "https://i.ytimg.com/vi/2Yjhzyhh32U/hq720.jpg",
    "duration": 8150,
-   "views": 29612
+   "views": 30269
   },
   {
    "title": "SAUVER LA COLONIE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #3",
@@ -105,7 +116,7 @@
    "video": "L8XqSkBQHfw",
    "image": "https://i.ytimg.com/vi/L8XqSkBQHfw/hq720.jpg",
    "duration": 4688,
-   "views": 14107
+   "views": 14267
   },
   {
    "title": "LE PALAIS DES GLACES | Castlevania Belmont's Curse - LET'S PLAY FR #12",
@@ -116,7 +127,7 @@
    "video": "Asp55htGZdQ",
    "image": "https://i.ytimg.com/vi/Asp55htGZdQ/hq720.jpg",
    "duration": 6267,
-   "views": 12318
+   "views": 12438
   },
   {
    "title": "Je vous dis tout sur le nouveau FromSoft, PRISONER’S VIGIL",
@@ -127,7 +138,7 @@
    "video": "jP2R5uEIR4Y",
    "image": "https://i.ytimg.com/vi/jP2R5uEIR4Y/hq720.jpg",
    "duration": 696,
-   "views": 26545
+   "views": 26827
   },
   {
    "title": "ABSOLUMENT IMMENSE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #2",
@@ -138,7 +149,7 @@
    "video": "7HanjlZBWAI",
    "image": "https://i.ytimg.com/vi/7HanjlZBWAI/hq720.jpg",
    "duration": 5998,
-   "views": 18516
+   "views": 18663
   },
   {
    "title": "TANKRAT : Des Boss géants, des Tanks, du Loot et je trouve ça cool !",
@@ -149,7 +160,7 @@
    "video": "n9K4q7qJNBM",
    "image": "https://i.ytimg.com/vi/n9K4q7qJNBM/hq720.jpg",
    "duration": 4694,
-   "views": 12561
+   "views": 12703
   },
   {
    "title": "LE MONT DE L'EMPRISONNEMENT | Phantom Blade Zero - LET'S PLAY FR #20",
@@ -160,7 +171,7 @@
    "video": "1wi6dAdG3cc",
    "image": "https://i.ytimg.com/vi/1wi6dAdG3cc/hq720.jpg",
    "duration": 4860,
-   "views": 12175
+   "views": 12237
   },
   {
    "title": "Doit-on BRÛLER les data centers ?",
@@ -171,7 +182,7 @@
    "video": "N5z_ummOOyk",
    "image": "https://i.ytimg.com/vi/N5z_ummOOyk/hq720.jpg",
    "duration": 6450,
-   "views": 9118
+   "views": 9249
   },
   {
    "title": "DÉCOUVREZ ENFIN XENOBLADE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #1",
@@ -182,7 +193,7 @@
    "video": "asZDdxMlfQI",
    "image": "https://i.ytimg.com/vi/asZDdxMlfQI/hq720.jpg",
    "duration": 5838,
-   "views": 44262
+   "views": 44517
   },
   {
    "title": "PHANTOM BLADE ZERO | #FIN : La fin de l'aventure avec le 100% en poche !",
@@ -193,7 +204,7 @@
    "video": "XwAmsV6uYqo",
    "image": "https://i.ytimg.com/vi/XwAmsV6uYqo/hq720.jpg",
    "duration": 6336,
-   "views": 4061
+   "views": 4075
   },
   {
    "title": "Crusader Kings 3, IA générative et crise chez Paradox",
@@ -204,7 +215,7 @@
    "video": "TJENi6dd5-M",
    "image": "https://i.ytimg.com/vi/TJENi6dd5-M/hq720.jpg",
    "duration": 1786,
-   "views": 21306
+   "views": 21392
   },
   {
    "title": "ABATTRE LA FOUDRE | Phantom Blade Zero - LET'S PLAY FR #19",
@@ -215,7 +226,7 @@
    "video": "oQHdh0KkZLY",
    "image": "https://i.ytimg.com/vi/oQHdh0KkZLY/hq720.jpg",
    "duration": 5372,
-   "views": 12850
+   "views": 12892
   },
   {
    "title": "GUNS of ESCHATON | #1 : Bienvenue au Far West en mode Souls Like !",
@@ -226,7 +237,7 @@
    "video": "NEXn4-ViDZw",
    "image": "https://i.ytimg.com/vi/NEXn4-ViDZw/hq720.jpg",
    "duration": 5711,
-   "views": 8620
+   "views": 8649
   },
   {
    "title": "LA CHUTE DE DRACULA | Castlevania Belmont's Curse - LET'S PLAY FR #11",
@@ -237,7 +248,7 @@
    "video": "OnpL8Wkp8nE",
    "image": "https://i.ytimg.com/vi/OnpL8Wkp8nE/hq720.jpg",
    "duration": 2566,
-   "views": 15089
+   "views": 15100
   },
   {
    "title": "VERTIGE SUR LE LAC | Phantom Blade Zero - LET'S PLAY FR #18",
@@ -248,7 +259,7 @@
    "video": "vP1B88-B0l4",
    "image": "https://i.ytimg.com/vi/vP1B88-B0l4/hq720.jpg",
    "duration": 4936,
-   "views": 13084
+   "views": 13129
   },
   {
    "title": "PHANTOM BLADE ZERO | #17 : La Forêt Rouge enneigée & Boss Yucong Marionnette déformée",
@@ -259,7 +270,7 @@
    "video": "95F3cLetS1c",
    "image": "https://i.ytimg.com/vi/95F3cLetS1c/hq720.jpg",
    "duration": 5114,
-   "views": 3760
+   "views": 3769
   },
   {
    "title": "GTA VI : nos avis après 250h de jeu (cumulées 🧠)",
@@ -270,7 +281,7 @@
    "video": "I7iUpLhfm70",
    "image": "https://i.ytimg.com/vi/I7iUpLhfm70/hq720.jpg",
    "duration": 9595,
-   "views": 51098
+   "views": 51325
   },
   {
    "title": "L'atypique GUNS of ESCHATON n'est pas un Souls Like à mettre entre toutes les mains (Test PC)",
@@ -281,7 +292,7 @@
    "video": "ggmmNDaTptM",
    "image": "https://i.ytimg.com/vi/ggmmNDaTptM/hq720.jpg",
    "duration": 1162,
-   "views": 39406
+   "views": 39563
   },
   {
    "title": "PHANTOM BLADE ZERO | #16 : Domaine Illusoire, Boss Yuding & Lei Dang Le Canon Tigre",
@@ -292,7 +303,7 @@
    "video": "8mDWxjsskuU",
    "image": "https://i.ytimg.com/vi/8mDWxjsskuU/hq720.jpg",
    "duration": 10776,
-   "views": 4039
+   "views": 4046
   },
   {
    "title": "Valve est dans la bouillie jusqu'au genoux",
@@ -303,7 +314,7 @@
    "video": "5VQbUHgKTIk",
    "image": "https://i.ytimg.com/vi/5VQbUHgKTIk/hq720.jpg",
    "duration": 1487,
-   "views": 29313
+   "views": 29359
   },
   {
    "title": "PHANTOM BLADE ZERO | #15 : Quai du Lac Gelé & Boss Maître épéiste du Blizzard",
@@ -314,7 +325,7 @@
    "video": "gCPsKR10uC8",
    "image": "https://i.ytimg.com/vi/gCPsKR10uC8/hq720.jpg",
    "duration": 5648,
-   "views": 3731
+   "views": 3738
   },
   {
    "title": "10 Jeux vidéo 🎮️ À Surveiller en DÉCEMBRE 2026 | #WISHLIST",
@@ -325,7 +336,7 @@
    "video": "A2V3a8UfAC8",
    "image": "https://i.ytimg.com/vi/A2V3a8UfAC8/hq720.jpg",
    "duration": 908,
-   "views": 28009
+   "views": 28033
   },
   {
    "title": "PHANTOM BLADE ZERO | #14 : Mont de l'Emprisonnement (part2) Boss Huangxing & Marionnette Charognarde",
@@ -336,7 +347,7 @@
    "video": "cm-ZvQ6xa_Q",
    "image": "https://i.ytimg.com/vi/cm-ZvQ6xa_Q/hq720.jpg",
    "duration": 6582,
-   "views": 3646
+   "views": 3655
   },
   {
    "title": "Ces jeux n'ont pas peur de GTA VI 💌",
@@ -347,7 +358,7 @@
    "video": "ir82ET8JWbA",
    "image": "https://i.ytimg.com/vi/ir82ET8JWbA/hq720.jpg",
    "duration": 5523,
-   "views": 27204
+   "views": 27225
   },
   {
    "title": "Actus Rétro 🕹️EA Classics, TheA1200 ou Egg Console",
@@ -358,7 +369,7 @@
    "video": "tAWiZq0tik4",
    "image": "https://i.ytimg.com/vi/tAWiZq0tik4/hq720.jpg",
    "duration": 3756,
-   "views": 19521
+   "views": 19545
   },
   {
    "title": "Unreal Engine 6 : la clé de bras géante d'Epic Games",
@@ -369,18 +380,7 @@
    "video": "_D6bi_M2tHo",
    "image": "https://i.ytimg.com/vi/_D6bi_M2tHo/hq720.jpg",
    "duration": 1568,
-   "views": 38912
-  },
-  {
-   "title": "Pourquoi l'Allemagne ADORE les jeux de simulation ?",
-   "link": "https://www.youtube.com/watch?v=hhzLlmXwL2A",
-   "date": "2026-11-23T14:46:56Z",
-   "source": "Origami",
-   "category": "Découverte & avis",
-   "video": "hhzLlmXwL2A",
-   "image": "https://i.ytimg.com/vi/hhzLlmXwL2A/hq720.jpg",
-   "duration": 405,
-   "views": 11214
+   "views": 38944
   },
   {
    "title": "RESONANCE est l'œuvre somme de FINAL FANTASY !",
@@ -391,7 +391,7 @@
    "video": "Ypn58CkxgPo",
    "image": "https://i.ytimg.com/vi/Ypn58CkxgPo/hq720.jpg",
    "duration": 1143,
-   "views": 28122
+   "views": 28126
   },
   {
    "title": "VALOR MORTIS est un Souls-Like UNIQUE en son genre !",
@@ -402,7 +402,7 @@
    "video": "32icze8rd0Q",
    "image": "https://i.ytimg.com/vi/32icze8rd0Q/hq720.jpg",
    "duration": 1056,
-   "views": 47850
+   "views": 47856
   },
   {
    "title": "DRAGON'S DOGMA 2 Dark Arisen mérite tout votre AMOUR !",
@@ -413,7 +413,7 @@
    "video": "GAb2HD9FhaY",
    "image": "https://i.ytimg.com/vi/GAb2HD9FhaY/hq720.jpg",
    "duration": 1198,
-   "views": 39828
+   "views": 39845
   },
   {
    "title": "ACE COMBAT 8 est une addiction, mais j'en attendais BIEN plus...",
@@ -435,7 +435,7 @@
    "video": "XGVP42-Xt_g",
    "image": "https://i.ytimg.com/vi/XGVP42-Xt_g/hq720.jpg",
    "duration": 4114,
-   "views": 65084
+   "views": 65096
   },
   {
    "title": "Le jeu le plus BRILLANT de l'année",
@@ -446,7 +446,7 @@
    "video": "DJDS_3Hawww",
    "image": "https://i.ytimg.com/vi/DJDS_3Hawww/hq720.jpg",
    "duration": 1088,
-   "views": 8874
+   "views": 8875
   },
   {
    "title": "ONIMUSHA: WAY OF THE SWORD est aussi fascinant que désolant...",
@@ -468,7 +468,7 @@
    "video": "r7IcKcDcwA4",
    "image": "https://i.ytimg.com/vi/r7IcKcDcwA4/hq720.jpg",
    "duration": 1092,
-   "views": 9364
+   "views": 9365
   },
   {
    "title": "Mon avis rapide sur la TARNISHED EDITION d'Elden Ring !",
@@ -479,10 +479,87 @@
    "video": "KIj1zw0h0d4",
    "image": "https://i.ytimg.com/vi/KIj1zw0h0d4/hq720.jpg",
    "duration": 737,
-   "views": 27923
+   "views": 27927
   }
  ],
  "news": [
+  {
+   "title": "Stranger Than Heaven : jouez gratuitement au début du jeu dès maintenant et conservez votre progression !",
+   "link": "https://www.xboxygen.com/News/379040-stranger-than-heaven-jouez-gratuitement-au-debut-du-jeu-des-maintenant-et-conservez-votre-progression",
+   "date": "2026-12-17T15:56:18+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/06/Stranger-Than-Heaven-1.jpg"
+  },
+  {
+   "title": "Le boycott de Xbox prend de l’ampleur : un autre studio retire son jeu du Microsoft Store",
+   "link": "https://www.xboxygen.com/News/379035-boycott-xbox-boomerang-fu-retire-microsoft-store",
+   "date": "2026-12-17T15:39:00+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/xbox-boycott-BDS.jpg"
+  },
+  {
+   "title": "Bonne nouvelle pour le jeu vidéo : l’Union européenne va faciliter le financement des studios dès 2027",
+   "link": "https://www.xboxygen.com/News/379032-bonne-nouvelle-pour-le-jeu-video-lunion-europeenne-va-faciliter-le-financement-des-studios-des-2027",
+   "date": "2026-12-17T14:54:48+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Union-europeenne.jpg"
+  },
+  {
+   "title": "Deux camions, une course-poursuite et 200 millions de dollars de puces Nvidia : un vol digne de GTA 6",
+   "link": "https://www.xboxygen.com/News/379027-deux-camions-une-course-poursuite-et-200-millions-de-dollars-de-puces-nvidia-un-vol-digne-de-gta-6",
+   "date": "2026-12-17T14:32:13+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/07/NVIDIA.jpg"
+  },
+  {
+   "title": "Windows 11 a trouvé une nouvelle façon de vous faire perdre patience quand sa mise à jour échoue à 99 %",
+   "link": "https://www.xboxygen.com/News/379024-windows-11-a-trouve-une-nouvelle-facon-de-vous-faire-perdre-patience-quand-sa-mise-a-jour-echoue-a-99",
+   "date": "2026-12-17T14:09:28+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/01/windows-11-bloque.webp"
+  },
+  {
+   "title": "Tainted Grail revient avec un nouveau RPG en monde ouvert prévu pour le printemps 2027",
+   "link": "https://www.xboxygen.com/News/379014-tainted-grail-revient-avec-un-nouveau-rpg-en-monde-ouvert-prevu-pour-le-printemps-2027",
+   "date": "2026-12-17T13:47:31+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Tainted-Grail-A-King-Foretold-2.jpg"
+  },
+  {
+   "title": "Vente Flash Noël : le TV LG OLED 65G6 à seulement 1 699 € et les LG OLED G6 à prix cassés !",
+   "link": "https://www.xboxygen.com/News/378542-vente-flash-noel-le-tv-lg-oled-65g6-a-seulement-1-699-e-et-les-lg-oled-g6-a-prix-casses",
+   "date": "2026-12-17T12:40:00+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/tv-lg-oled-65G6-noel.jpg"
+  },
+  {
+   "title": "GTA 6 possède au moins 13 variantes de fin : voici comment toutes les débloquer et obtenir la meilleure",
+   "link": "https://www.xboxygen.com/News/378666-gta-6-fins-meilleure-fin",
+   "date": "2026-12-17T11:44:36+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/gta-6-toutes-les-fins-jason-lucia.jpg"
+  },
+  {
+   "title": "Jeux physiques : la nouvelle Xbox a une occasion en or de prendre PlayStation à contre-pied",
+   "link": "https://www.xboxygen.com/News/378860-xbox-helix-lecteur-disque-jeux-physiques-playstation",
+   "date": "2026-12-17T11:28:37+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/xbox-helix-mockup-disque.jpg"
+  },
+  {
+   "title": "Clair Obscur : Expedition 33 remplit le Stade de France en 48 heures, et Sandfall tease quelque chose",
+   "link": "https://www.xboxygen.com/News/378938-clair-obscur-expedition-33-remplit-le-stade-de-france-en-48-heures-et-sandfall-tease-quelque-chose",
+   "date": "2026-12-17T09:54:30+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/09/conert-clair-obscur-expedition-33.jpg"
+  },
+  {
+   "title": "Mega Man: Dual Override dévoile sa date de sortie, ses nouveaux boss et le gameplay de Proto Man",
+   "link": "https://www.xboxygen.com/News/378902-mega-man-dual-override-devoile-sa-date-de-sortie-ses-nouveaux-boss-et-le-gameplay-de-proto-man",
+   "date": "2026-12-17T09:30:56+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2025/12/Mega-Man-Dual-Override-3.jpg"
+  },
   {
    "title": "« Vous aurez peur que quelqu’un frappe à votre porte » : Hideo Kojima donne des nouvelles de son prochain jeu Xbox",
    "link": "https://www.xboxygen.com/News/378884-od-physint-kojima-developpement-jeux-xbox-decembre-2026",
@@ -512,81 +589,46 @@
    "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Prey-Mooncrash.jpg"
   },
   {
-   "title": "Test – Pizza Slice – Cauchemars en cuisine",
-   "link": "https://www.xboxygen.com/Tests/378817-test-pizza-slice-cauchemars-en-cuisine",
-   "date": "2026-12-17T08:30:00+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/2560_by_1440_pizza.jpg"
+   "title": "Red Dead Redemption 2 a été l’une des inspirations de CD Projekt RED pour The Witcher 4",
+   "link": "https://www.actugaming.net/red-dead-redemption-2-a-ete-lune-des-inspirations-de-cd-projekt-red-pour-the-witcher-4-843237/",
+   "date": "2026-12-17T15:39:56+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/12/the-witcher-4-03.jpg"
   },
   {
-   "title": "Marathon bientôt gratuit : Bungie annonce une nouvelle édition pour relancer son shooter",
-   "link": "https://www.xboxygen.com/News/378857-marathon-gratuit-free-starter-edition-mars-2027",
-   "date": "2026-12-17T07:13:46+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2025/10/marathon-g.jpg"
+   "title": "Une démo de Stranger Than Heaven vient de sortir, mais uniquement sur consoles pour le moment",
+   "link": "https://www.actugaming.net/une-demo-de-stranger-than-heaven-vient-de-sortir-mais-uniquement-sur-consoles-pour-le-moment-843231/",
+   "date": "2026-12-17T14:42:41+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/06/STRANGER-THAN-HEAVEN-1.jpg"
   },
   {
-   "title": "« Nous avons sérieusement envisagé de fermer l’entreprise » : les créateurs de Splitgate font leur mea culpa",
-   "link": "https://www.xboxygen.com/News/378836-nous-avons-serieusement-envisage-de-fermer-lentreprise-les-createurs-de-splitgate-font-leur-mea-culpa",
-   "date": "2026-12-16T16:56:55+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Splitgate-2-Summer-Game-Fest-2025.jpg"
+   "title": "Avec son dernier concert, Clair Obscur: Expedition 33 n’aura eu besoin que de deux jours pour remplir le Stade de France",
+   "link": "https://www.actugaming.net/avec-son-dernier-concert-clair-obscur-expedition-33-naura-eu-besoin-que-de-deux-jours-pour-remplir-le-stade-de-france-843227/",
+   "date": "2026-12-17T14:15:35+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/12/clair-obscur-expedition-33.jpg"
   },
   {
-   "title": "Halo bientôt au cinéma ? Un projet de film pour le moins inattendu se dévoile",
-   "link": "https://www.xboxygen.com/News/378832-halo-bientot-au-cinema-un-projet-de-film-pour-le-moins-inattendu-se-devoile",
-   "date": "2026-12-16T16:28:14+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/07/halo-campaign-evolved-secret-ending-teasing.jpg"
+   "title": "Detroit Become Human continue de bien se vendre et atteint désormais un palier majeur",
+   "link": "https://www.actugaming.net/detroit-become-human-continue-de-bien-se-vendre-et-atteint-desormais-un-palier-majeur-843224/",
+   "date": "2026-12-17T14:02:05+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2018/11/Detroit-Become-Human-Game.jpg"
   },
   {
-   "title": "Electronic Arts : Battlefield et Pokémon GO bientôt réunis au sein d’un géant saoudien du divertissement",
-   "link": "https://www.xboxygen.com/News/378818-electronic-arts-battlefield-et-pokemon-go-bientot-reunis-au-sein-dun-geant-saoudien-du-divertissement",
-   "date": "2026-12-16T16:03:18+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/07/andrew-wilson-battlefield-6.jpg"
+   "title": "Le boss de Halo Studios s’en va, tandis qu’un ancien de Bungie rejoint le nouveau studio centré sur Halo",
+   "link": "https://www.actugaming.net/le-boss-de-halo-studios-sen-va-tandis-quun-ancien-de-bungie-rejoint-le-nouveau-studio-centre-sur-halo-843221/",
+   "date": "2026-12-17T10:30:45+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/06/halo-campaign-evolved.jpg"
   },
   {
-   "title": "Star Wars KOTOR Remake devait être le « one more thing » des Game Awards, mais le leak du Xbox Store a tout gâché",
-   "link": "https://www.xboxygen.com/News/378811-star-wars-kotor-remake-devait-etre-le-one-more-thing-des-game-awards-mais-le-leak-du-xbox-store-a-tout-bouleverse",
-   "date": "2026-12-16T15:45:43+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/game-awards-resume-recap.jpg"
-  },
-  {
-   "title": "Legion Go 2 : Lenovo préparerait une nouvelle console avec la puce Intel qui ridiculise les ROG Xbox Ally",
-   "link": "https://www.xboxygen.com/News/378744-legion-go-2-lenovo-preparerait-une-nouvelle-console-avec-la-puce-intel-qui-ridiculise-les-rog-xbox-ally",
-   "date": "2026-12-16T14:55:31+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/10/Legion-Go-Gen-2.jpg"
-  },
-  {
-   "title": "Palworld: Palfarm se dévoile : le Stardew Valley-like de Pocketpair vous permettra même de vous marier",
-   "link": "https://www.xboxygen.com/News/378803-palworld-palfarm-se-devoile-le-stardew-valley-like-de-pocketpair-vous-permettra-meme-de-vous-marier",
-   "date": "2026-12-16T14:51:32+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Palworld-Palfarm.jpg"
-  },
-  {
-   "title": "DokeV : le Pokémon-like des créateurs de Crimson Desert revient enfin et confirme son arrivée en 2028",
-   "link": "https://www.xboxygen.com/News/378799-dokev-le-pokemon-like-des-createurs-de-crimson-desert-revient-enfin-et-confirme-son-arrivee-en-2028",
-   "date": "2026-12-16T14:28:09+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/03/DokeV-1.jpg"
-  },
-  {
-   "title": "The CUBE : ce jeu situé dans l’univers d’Atomic Heart pourrait finalement faire l’impasse sur Xbox",
-   "link": "https://www.xboxygen.com/News/378777-the-cube-ce-jeu-situe-dans-lunivers-datomic-heart-pourrait-finalement-faire-limpasse-sur-xbox",
-   "date": "2026-12-16T13:21:40+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/The-Cube.jpg"
-  },
-  {
-   "title": "Noël approche et vous êtes en panne d’idées ? Voici 10 cadeaux de dernière minute pour faire plaisir aux gamers",
-   "link": "https://www.xboxygen.com/News/378757-noel-approche-et-vous-etes-en-panne-didees-voici-10-cadeaux-de-derniere-minute-pour-faire-plaisir-aux-gamers",
-   "date": "2026-12-16T12:46:37+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/cadeau-noel-gamer-2026.png"
+   "title": "Falcom annonce The Legend of Heroes: Trails beyond the Horizon II ainsi que des remakes pour Trails in the Sky the 3rd et Trails from Zero",
+   "link": "https://www.actugaming.net/falcom-annonce-the-legend-of-heroes-trails-beyond-the-horizon-ii-ainsi-que-des-remakes-pour-trails-in-the-sky-the-3rd-et-trails-from-zero-843205/",
+   "date": "2026-12-17T10:02:03+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/12/trails-in-the-sky-3rd.jpg"
   },
   {
    "title": "Mega Man: Dual Override dégainera ses gros canons en avril, une édition physique a été annoncée",
@@ -615,48 +657,6 @@
    "date": "2026-12-16T17:11:04+00:00",
    "source": "ActuGaming",
    "image": "https://static.actugaming.net/media/2023/10/star-citizen-squadron-42.webp"
-  },
-  {
-   "title": "Après Life is Strange, c’est au tour de Lost Records: Bloom & Rage d’être adapté en série TV",
-   "link": "https://www.actugaming.net/apres-life-is-strange-cest-au-tour-de-lost-records-bloom-rage-detre-adapte-en-serie-tv-843120/",
-   "date": "2026-12-16T16:52:06+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2024/08/Lost-Records-Bloom-and-Rage_2023_12-07-23_002.jpg"
-  },
-  {
-   "title": "Si vous avez acheté Empulse de 1047 Games (Splitgate), le prochain jeu du studio vous sera offert",
-   "link": "https://www.actugaming.net/si-vous-avez-achete-empulse-de-1047-games-splitgate-le-prochain-jeu-du-studio-vous-sera-offert-843106/",
-   "date": "2026-12-16T16:11:38+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/05/empulse-5.jpg"
-  },
-  {
-   "title": "Suite à la fuite du trailer du remake Star Wars: Knights of the Old Republic, Geoff Keighley a voulu retirer le jeu des Game Awards",
-   "link": "https://www.actugaming.net/suite-a-la-fuite-du-trailer-du-remake-star-wars-knights-of-the-old-republic-geoff-keighley-a-voulu-retirer-le-jeu-des-game-awards-843102/",
-   "date": "2026-12-16T15:25:12+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/star-wars-knights-of-the-old-republic-remake.jpg"
-  },
-  {
-   "title": "DokeV revient pour nous montrer son monde aussi enfantin qu’enchanteur, avec une sortie confirmée pour 2028",
-   "link": "https://www.actugaming.net/dokev-revient-pour-nous-montrer-son-monde-aussi-enfantin-quenchanteur-avec-une-sortie-confirmee-pour-2028-843097/",
-   "date": "2026-12-16T14:40:31+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/dokev.jpg"
-  },
-  {
-   "title": "La série de RPG en vue à la première personne Tainted Grail revient avec un nouvel épisode, A King Foretold",
-   "link": "https://www.actugaming.net/la-serie-de-rpg-en-vue-a-la-premiere-personne-tainted-grail-revient-avec-un-nouvel-episode-a-king-foretold-843089/",
-   "date": "2026-12-16T14:16:22+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/tainted-grail-a-king-foretold.jpg"
-  },
-  {
-   "title": "Electronic Arts et Savvy Games Group fusionnent pour devenir Savvy Entertainment",
-   "link": "https://www.actugaming.net/electronic-arts-et-savvy-games-group-fusionnent-pour-devenir-savvy-entertainment-843086/",
-   "date": "2026-12-16T13:32:40+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2025/09/electronic-arts.jpeg"
   }
  ]
 }
