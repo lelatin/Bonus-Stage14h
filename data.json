@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:00:06+00:00",
+ "updated": "2026-12-18T16:43:45+00:00",
  "sources": [
   {
    "name": "Loudic",
@@ -42,6 +42,17 @@
  ],
  "articles": [
   {
+   "title": "L'Afrobeats à l'aide du jeu vidéo nigérian ?",
+   "link": "https://www.youtube.com/watch?v=v4IHqCOW84k",
+   "date": "2026-12-18T15:37:06Z",
+   "source": "Origami",
+   "category": "Découverte & avis",
+   "video": "v4IHqCOW84k",
+   "image": "https://i.ytimg.com/vi/v4IHqCOW84k/hq720.jpg",
+   "duration": 445,
+   "views": 93
+  },
+  {
    "title": "LE DÉBUT DES EMBROUILLES | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #5",
    "link": "https://www.youtube.com/watch?v=6GXUd6B5kk8",
    "date": "2026-12-17T16:25:07Z",
@@ -50,7 +61,7 @@
    "video": "6GXUd6B5kk8",
    "image": "https://i.ytimg.com/vi/6GXUd6B5kk8/hq720.jpg",
    "duration": 3413,
-   "views": 6519
+   "views": 7485
   },
   {
    "title": "GUNS of ESCHATON | #4 : La Mine de Hatchet, Boss Boucher & Moteur N°6",
@@ -61,7 +72,7 @@
    "video": "v5mW6xDFU5Y",
    "image": "https://i.ytimg.com/vi/v5mW6xDFU5Y/hq720.jpg",
    "duration": 5454,
-   "views": 1532
+   "views": 1778
   },
   {
    "title": "Comment travailler avec un géant du jeu vidéo ?",
@@ -72,7 +83,7 @@
    "video": "CzmSlwOVpWg",
    "image": "https://i.ytimg.com/vi/CzmSlwOVpWg/hq720.jpg",
    "duration": 1947,
-   "views": 6248
+   "views": 6775
   },
   {
    "title": "UN MYSTERIEUX INCONNU | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #4",
@@ -83,7 +94,7 @@
    "video": "DPnzTOHFpgE",
    "image": "https://i.ytimg.com/vi/DPnzTOHFpgE/hq720.jpg",
    "duration": 4297,
-   "views": 13625
+   "views": 13792
   },
   {
    "title": "GUNS of ESCHATON | #3 : La Ville de Hatchet & Boss Cheval de Fer",
@@ -94,7 +105,7 @@
    "video": "06cmf6uSs5U",
    "image": "https://i.ytimg.com/vi/06cmf6uSs5U/hq720.jpg",
    "duration": 5622,
-   "views": 3230
+   "views": 3275
   },
   {
    "title": "CE COMBAT EST HALLUCINANT | Phantom Blade Zero - LET'S PLAY FR #21",
@@ -105,7 +116,7 @@
    "video": "sr5iFLUphmY",
    "image": "https://i.ytimg.com/vi/sr5iFLUphmY/hq720.jpg",
    "duration": 3039,
-   "views": 11649
+   "views": 11728
   },
   {
    "title": "GUNS of ESCHATON | #2 : Terminons la zone du Désert oublié & Boss Œil Angélique",
@@ -116,7 +127,7 @@
    "video": "O0F4FO7EiGc",
    "image": "https://i.ytimg.com/vi/O0F4FO7EiGc/hq720.jpg",
    "duration": 4061,
-   "views": 4262
+   "views": 4274
   },
   {
    "title": "L'HEBDO 💌 Récap' Game Awards, Rayman Legends Retold et Escape the Baby Alarm",
@@ -127,7 +138,7 @@
    "video": "2Yjhzyhh32U",
    "image": "https://i.ytimg.com/vi/2Yjhzyhh32U/hq720.jpg",
    "duration": 8150,
-   "views": 31261
+   "views": 31618
   },
   {
    "title": "SAUVER LA COLONIE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #3",
@@ -138,7 +149,7 @@
    "video": "L8XqSkBQHfw",
    "image": "https://i.ytimg.com/vi/L8XqSkBQHfw/hq720.jpg",
    "duration": 4688,
-   "views": 14528
+   "views": 14571
   },
   {
    "title": "LE PALAIS DES GLACES | Castlevania Belmont's Curse - LET'S PLAY FR #12",
@@ -149,7 +160,7 @@
    "video": "Asp55htGZdQ",
    "image": "https://i.ytimg.com/vi/Asp55htGZdQ/hq720.jpg",
    "duration": 6267,
-   "views": 12649
+   "views": 12709
   },
   {
    "title": "Je vous dis tout sur le nouveau FromSoft, PRISONER’S VIGIL",
@@ -160,7 +171,7 @@
    "video": "jP2R5uEIR4Y",
    "image": "https://i.ytimg.com/vi/jP2R5uEIR4Y/hq720.jpg",
    "duration": 696,
-   "views": 27337
+   "views": 27380
   },
   {
    "title": "ABSOLUMENT IMMENSE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #2",
@@ -171,7 +182,7 @@
    "video": "7HanjlZBWAI",
    "image": "https://i.ytimg.com/vi/7HanjlZBWAI/hq720.jpg",
    "duration": 5998,
-   "views": 19035
+   "views": 19105
   },
   {
    "title": "TANKRAT : Des Boss géants, des Tanks, du Loot et je trouve ça cool !",
@@ -182,7 +193,7 @@
    "video": "n9K4q7qJNBM",
    "image": "https://i.ytimg.com/vi/n9K4q7qJNBM/hq720.jpg",
    "duration": 4694,
-   "views": 13077
+   "views": 13181
   },
   {
    "title": "LE MONT DE L'EMPRISONNEMENT | Phantom Blade Zero - LET'S PLAY FR #20",
@@ -193,7 +204,7 @@
    "video": "1wi6dAdG3cc",
    "image": "https://i.ytimg.com/vi/1wi6dAdG3cc/hq720.jpg",
    "duration": 4860,
-   "views": 12349
+   "views": 12385
   },
   {
    "title": "Doit-on BRÛLER les data centers ?",
@@ -204,7 +215,7 @@
    "video": "N5z_ummOOyk",
    "image": "https://i.ytimg.com/vi/N5z_ummOOyk/hq720.jpg",
    "duration": 6450,
-   "views": 9446
+   "views": 9543
   },
   {
    "title": "DÉCOUVREZ ENFIN XENOBLADE | Xenoblade Chronicles : Definitive Edition - LET'S PLAY FR #1",
@@ -215,7 +226,7 @@
    "video": "asZDdxMlfQI",
    "image": "https://i.ytimg.com/vi/asZDdxMlfQI/hq720.jpg",
    "duration": 5838,
-   "views": 45188
+   "views": 45388
   },
   {
    "title": "PHANTOM BLADE ZERO | #FIN : La fin de l'aventure avec le 100% en poche !",
@@ -226,7 +237,7 @@
    "video": "XwAmsV6uYqo",
    "image": "https://i.ytimg.com/vi/XwAmsV6uYqo/hq720.jpg",
    "duration": 6336,
-   "views": 4160
+   "views": 4180
   },
   {
    "title": "Crusader Kings 3, IA générative et crise chez Paradox",
@@ -237,7 +248,7 @@
    "video": "TJENi6dd5-M",
    "image": "https://i.ytimg.com/vi/TJENi6dd5-M/hq720.jpg",
    "duration": 1786,
-   "views": 21485
+   "views": 21519
   },
   {
    "title": "ABATTRE LA FOUDRE | Phantom Blade Zero - LET'S PLAY FR #19",
@@ -248,7 +259,7 @@
    "video": "oQHdh0KkZLY",
    "image": "https://i.ytimg.com/vi/oQHdh0KkZLY/hq720.jpg",
    "duration": 5372,
-   "views": 12977
+   "views": 12991
   },
   {
    "title": "GUNS of ESCHATON | #1 : Bienvenue au Far West en mode Souls Like !",
@@ -259,7 +270,7 @@
    "video": "NEXn4-ViDZw",
    "image": "https://i.ytimg.com/vi/NEXn4-ViDZw/hq720.jpg",
    "duration": 5711,
-   "views": 8802
+   "views": 8867
   },
   {
    "title": "LA CHUTE DE DRACULA | Castlevania Belmont's Curse - LET'S PLAY FR #11",
@@ -270,7 +281,7 @@
    "video": "OnpL8Wkp8nE",
    "image": "https://i.ytimg.com/vi/OnpL8Wkp8nE/hq720.jpg",
    "duration": 2566,
-   "views": 15164
+   "views": 15170
   },
   {
    "title": "PHANTOM BLADE ZERO | #17 : La Forêt Rouge enneigée & Boss Yucong Marionnette déformée",
@@ -281,7 +292,7 @@
    "video": "95F3cLetS1c",
    "image": "https://i.ytimg.com/vi/95F3cLetS1c/hq720.jpg",
    "duration": 5114,
-   "views": 3825
+   "views": 3831
   },
   {
    "title": "GTA VI : nos avis après 250h de jeu (cumulées 🧠)",
@@ -292,7 +303,7 @@
    "video": "I7iUpLhfm70",
    "image": "https://i.ytimg.com/vi/I7iUpLhfm70/hq720.jpg",
    "duration": 9595,
-   "views": 51622
+   "views": 51733
   },
   {
    "title": "L'atypique GUNS of ESCHATON n'est pas un Souls Like à mettre entre toutes les mains (Test PC)",
@@ -303,7 +314,7 @@
    "video": "ggmmNDaTptM",
    "image": "https://i.ytimg.com/vi/ggmmNDaTptM/hq720.jpg",
    "duration": 1162,
-   "views": 40025
+   "views": 40116
   },
   {
    "title": "PHANTOM BLADE ZERO | #16 : Domaine Illusoire, Boss Yuding & Lei Dang Le Canon Tigre",
@@ -314,7 +325,7 @@
    "video": "8mDWxjsskuU",
    "image": "https://i.ytimg.com/vi/8mDWxjsskuU/hq720.jpg",
    "duration": 10776,
-   "views": 4098
+   "views": 4104
   },
   {
    "title": "Valve est dans la bouillie jusqu'au genoux",
@@ -325,7 +336,7 @@
    "video": "5VQbUHgKTIk",
    "image": "https://i.ytimg.com/vi/5VQbUHgKTIk/hq720.jpg",
    "duration": 1487,
-   "views": 29398
+   "views": 29402
   },
   {
    "title": "PHANTOM BLADE ZERO | #15 : Quai du Lac Gelé & Boss Maître épéiste du Blizzard",
@@ -336,7 +347,7 @@
    "video": "gCPsKR10uC8",
    "image": "https://i.ytimg.com/vi/gCPsKR10uC8/hq720.jpg",
    "duration": 5648,
-   "views": 3782
+   "views": 3788
   },
   {
    "title": "10 Jeux vidéo 🎮️ À Surveiller en DÉCEMBRE 2026 | #WISHLIST",
@@ -347,7 +358,7 @@
    "video": "A2V3a8UfAC8",
    "image": "https://i.ytimg.com/vi/A2V3a8UfAC8/hq720.jpg",
    "duration": 908,
-   "views": 28074
+   "views": 28081
   },
   {
    "title": "Ces jeux n'ont pas peur de GTA VI 💌",
@@ -358,7 +369,7 @@
    "video": "ir82ET8JWbA",
    "image": "https://i.ytimg.com/vi/ir82ET8JWbA/hq720.jpg",
    "duration": 5523,
-   "views": 27247
+   "views": 27271
   },
   {
    "title": "Actus Rétro 🕹️EA Classics, TheA1200 ou Egg Console",
@@ -369,18 +380,7 @@
    "video": "tAWiZq0tik4",
    "image": "https://i.ytimg.com/vi/tAWiZq0tik4/hq720.jpg",
    "duration": 3756,
-   "views": 19599
-  },
-  {
-   "title": "Unreal Engine 6 : la clé de bras géante d'Epic Games",
-   "link": "https://www.youtube.com/watch?v=_D6bi_M2tHo",
-   "date": "2026-11-25T14:36:21Z",
-   "source": "Origami",
-   "category": "Découverte & avis",
-   "video": "_D6bi_M2tHo",
-   "image": "https://i.ytimg.com/vi/_D6bi_M2tHo/hq720.jpg",
-   "duration": 1568,
-   "views": 38972
+   "views": 19613
   },
   {
    "title": "RESONANCE est l'œuvre somme de FINAL FANTASY !",
@@ -402,7 +402,7 @@
    "video": "32icze8rd0Q",
    "image": "https://i.ytimg.com/vi/32icze8rd0Q/hq720.jpg",
    "duration": 1056,
-   "views": 47877
+   "views": 47887
   },
   {
    "title": "DRAGON'S DOGMA 2 Dark Arisen mérite tout votre AMOUR !",
@@ -413,7 +413,7 @@
    "video": "GAb2HD9FhaY",
    "image": "https://i.ytimg.com/vi/GAb2HD9FhaY/hq720.jpg",
    "duration": 1198,
-   "views": 39891
+   "views": 39903
   },
   {
    "title": "ACE COMBAT 8 est une addiction, mais j'en attendais BIEN plus...",
@@ -424,7 +424,7 @@
    "video": "XI0jf-9qI3I",
    "image": "https://i.ytimg.com/vi/XI0jf-9qI3I/hq720.jpg",
    "duration": 1161,
-   "views": 17620
+   "views": 17628
   },
   {
    "title": "L'HISTOIRE de CONTROL • Analyse et explications",
@@ -435,7 +435,7 @@
    "video": "XGVP42-Xt_g",
    "image": "https://i.ytimg.com/vi/XGVP42-Xt_g/hq720.jpg",
    "duration": 4114,
-   "views": 65137
+   "views": 65158
   },
   {
    "title": "Le jeu le plus BRILLANT de l'année",
@@ -446,7 +446,7 @@
    "video": "DJDS_3Hawww",
    "image": "https://i.ytimg.com/vi/DJDS_3Hawww/hq720.jpg",
    "duration": 1088,
-   "views": 8878
+   "views": 8880
   },
   {
    "title": "ONIMUSHA: WAY OF THE SWORD est aussi fascinant que désolant...",
@@ -457,7 +457,7 @@
    "video": "e8gZl76KMn8",
    "image": "https://i.ytimg.com/vi/e8gZl76KMn8/hq720.jpg",
    "duration": 1166,
-   "views": 18094
+   "views": 18097
   },
   {
    "title": "A Plague Tale Resonance, la SURPRISE du chef !",
@@ -468,7 +468,7 @@
    "video": "r7IcKcDcwA4",
    "image": "https://i.ytimg.com/vi/r7IcKcDcwA4/hq720.jpg",
    "duration": 1092,
-   "views": 9368
+   "views": 9371
   },
   {
    "title": "Mon avis rapide sur la TARNISHED EDITION d'Elden Ring !",
@@ -479,10 +479,52 @@
    "video": "KIj1zw0h0d4",
    "image": "https://i.ytimg.com/vi/KIj1zw0h0d4/hq720.jpg",
    "duration": 737,
-   "views": 27935
+   "views": 27937
   }
  ],
  "news": [
+  {
+   "title": "Xbox Game Pass : prix, comparatif et conseils pour choisir son abonnement",
+   "link": "https://www.xboxygen.com/News/25022-xbox-game-pass-comparatif-prix-abonnements",
+   "date": "2026-12-18T15:31:02+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/08/xbox-game-pass-prix-comparatif-abonnements.jpg"
+  },
+  {
+   "title": "Test — Zero Hour — Une belle promesse tactique qui vire au fiasco",
+   "link": "https://www.xboxygen.com/Tests/378956-test-zero-hour-une-belle-promesse-tactique-qui-vire-au-fiasco",
+   "date": "2026-12-18T15:30:00+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Zero-Hour-1.jpg"
+  },
+  {
+   "title": "Soldes Steam : Xbox casse les prix de ses plus grandes licences, voici toutes les promotions",
+   "link": "https://www.xboxygen.com/News/379179-soldes-steam-xbox-casse-les-prix-de-ses-plus-grandes-licences-voici-toutes-les-promotions",
+   "date": "2026-12-18T14:58:22+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Logo-Steam-vert-Xbox.jpg"
+  },
+  {
+   "title": "007 First Light : IO Interactive officialise déjà une suite après plus de 5 millions de ventes",
+   "link": "https://www.xboxygen.com/News/379175-007-first-light-io-interactive-officialise-deja-une-suite-apres-plus-de-5-millions-de-ventes",
+   "date": "2026-12-18T14:31:25+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/10/007-First-Light.jpg"
+  },
+  {
+   "title": "The Witcher 4 : CD Projekt RED révèle à quel point Lady Gaga a influencé l’écriture de son personnage",
+   "link": "https://www.xboxygen.com/News/379172-the-witcher-4-lady-gaga-cd-projekt-reecriture-personnage-aurelia",
+   "date": "2026-12-18T13:55:43+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/The-Witcher-4-1.jpg"
+  },
+  {
+   "title": "Lords of the Fallen II : ce soulslike veut faire de votre agressivité votre meilleure arme",
+   "link": "https://www.xboxygen.com/News/379162-lords-of-the-fallen-ii-gameplay-nouveau-systeme-combat-agressivite",
+   "date": "2026-12-18T13:29:44+00:00",
+   "source": "Xboxygen",
+   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Lords-of-the-Fallen-2.jpg"
+  },
   {
    "title": "Call of Duty: Modern Warfare 4 clôt une saga, mais ne marque pas la fin de la sous-franchise",
    "link": "https://www.xboxygen.com/News/379129-call-of-duty-modern-warfare-4-clot-une-saga-mais-ne-marque-pas-la-fin-de-la-sous-franchise",
@@ -547,46 +589,53 @@
    "image": "https://www.xboxygen.com/wp-content/uploads/2025/09/Lies-of-P.jpg"
   },
   {
-   "title": "Clair Obscur : Expedition 33 remplit le Stade de France en 48 heures et s’offre une deuxième date !",
-   "link": "https://www.xboxygen.com/News/378938-clair-obscur-expedition-33-remplit-le-stade-de-france-en-48-heures-et-sandfall-tease-quelque-chose",
-   "date": "2026-12-17T16:30:00+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/clair-obscur-paris-stade-france-2027.jpg"
+   "title": "Vous pouvez tester Ace Combat 8: Wings of Theve dès maintenant grâce à une démo",
+   "link": "https://www.actugaming.net/vous-pouvez-tester-ace-combat-8-wings-of-theve-des-maintenant-grace-a-une-demo-843295/",
+   "date": "2026-12-18T16:37:53+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2025/12/Ace-Combat-8-Wings-of-Theve.jpg"
   },
   {
-   "title": "GTA 6 : son lancement historique semble avoir boosté les ventes de consoles Xbox aux États-Unis",
-   "link": "https://www.xboxygen.com/News/379046-gta-6-son-lancement-historique-semble-avoir-booste-les-ventes-de-consoles-xbox-aux-etats-unis",
-   "date": "2026-12-17T16:28:31+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/10/GTA-6-Jason-et-Lucia.jpg"
+   "title": "Chez Paradox Interactive (Crusader Kings, Cities Skylines), utiliser l’IA est désormais obligatoire et ne pas le faire est sanctionné",
+   "link": "https://www.actugaming.net/chez-paradox-interactive-crusader-kings-cities-skylines-utiliser-lia-est-desormais-obligatoire-et-ne-pas-le-faire-est-sanctionne-843290/",
+   "date": "2026-12-18T16:14:33+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2019/10/crusaders-kings-3.jpeg"
   },
   {
-   "title": "Stranger Than Heaven : jouez gratuitement au début du jeu dès maintenant et conservez votre progression !",
-   "link": "https://www.xboxygen.com/News/379040-stranger-than-heaven-jouez-gratuitement-au-debut-du-jeu-des-maintenant-et-conservez-votre-progression",
-   "date": "2026-12-17T15:56:18+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2025/06/Stranger-Than-Heaven-1.jpg"
+   "title": "Sony répète qu’il n’a pas encore envie de se presser pour sortir la PS6 étant donné que la PS5 cartonne encore",
+   "link": "https://www.actugaming.net/sony-repete-quil-na-pas-encore-envie-de-se-presser-pour-sortir-la-ps6-etant-donne-que-la-ps5-cartonne-encore-843278/",
+   "date": "2026-12-18T14:50:45+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2024/09/PS5-pro-4.jpg"
   },
   {
-   "title": "Le boycott de Xbox prend de l’ampleur : un autre studio retire son jeu du Microsoft Store",
-   "link": "https://www.xboxygen.com/News/379035-boycott-xbox-boomerang-fu-retire-microsoft-store",
-   "date": "2026-12-17T15:39:00+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/xbox-boycott-BDS.jpg"
+   "title": "La suite de 007 First Light est confirmée, IO Interactive rempile aux côtés d’Amazon",
+   "link": "https://www.actugaming.net/la-suite-de-007-first-light-est-confirmee-io-interactive-rempile-aux-cotes-damazon-843285/",
+   "date": "2026-12-18T14:32:33+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2025/06/007-first-light-screenshot-01.jpg"
   },
   {
-   "title": "Bonne nouvelle pour le jeu vidéo : l’Union européenne va faciliter le financement des studios dès 2027",
-   "link": "https://www.xboxygen.com/News/379032-bonne-nouvelle-pour-le-jeu-video-lunion-europeenne-va-faciliter-le-financement-des-studios-des-2027",
-   "date": "2026-12-17T14:54:48+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/12/Union-europeenne.jpg"
+   "title": "Le film The Legend of Zelda sera dévoilé à l’occasion d’un Nintendo Direct ce 22 décembre",
+   "link": "https://www.actugaming.net/le-film-the-legend-of-zelda-sera-devoile-a-loccasion-dun-nintendo-direct-ce-22-decembre-843282/",
+   "date": "2026-12-18T14:20:29+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/04/zelda-film-3.jpg"
   },
   {
-   "title": "Deux camions, une course-poursuite et 200 millions de dollars de puces Nvidia : un vol digne de GTA 6",
-   "link": "https://www.xboxygen.com/News/379027-deux-camions-une-course-poursuite-et-200-millions-de-dollars-de-puces-nvidia-un-vol-digne-de-gta-6",
-   "date": "2026-12-17T14:32:13+00:00",
-   "source": "Xboxygen",
-   "image": "https://www.xboxygen.com/wp-content/uploads/2026/07/NVIDIA.jpg"
+   "title": "Guild Wars 3 : ArenaNet dévoile les Vahtis, la quatrième espèce jouable de son prochain MMORPG",
+   "link": "https://www.actugaming.net/guild-wars-3-vahtis-espece-jouable-843274/",
+   "date": "2026-12-18T14:03:29+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/12/guild-wars-3-vahti.jpg"
+  },
+  {
+   "title": "Humankind 2 : Amplitude Studios nous présente son système de climat dynamique dans une nouvelle vidéo de gameplay",
+   "link": "https://www.actugaming.net/humankind-2-gameplay-climat-dynamique-843269/",
+   "date": "2026-12-18T11:32:04+00:00",
+   "source": "ActuGaming",
+   "image": "https://static.actugaming.net/media/2026/12/humankind-2-climat-scaled.jpg"
   },
   {
    "title": "Styles découverts GTA 6 : où trouver tous les styles de magazines et montres de luxe ?",
@@ -608,55 +657,6 @@
    "date": "2026-12-17T18:24:37+00:00",
    "source": "ActuGaming",
    "image": "https://static.actugaming.net/media/2024/01/Steam.webp"
-  },
-  {
-   "title": "Montres GTA 6 : où trouver les 34 montres de luxe ?",
-   "link": "https://www.actugaming.net/emplacement-montres-de-luxe-gta-6-842602/",
-   "date": "2026-12-17T17:17:59+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/montre-novak-laurent-argonaute-gta-6-18.jpg"
-  },
-  {
-   "title": "Le calendrier de l’Avent de l’Epic Games Store débute officiellement avec My Time at Sandrock, gratuit durant 24 heures",
-   "link": "https://www.actugaming.net/le-calendrier-de-lavent-de-lepic-games-store-debute-officiellement-avec-my-time-at-sandrock-gratuit-durant-24-heures-843253/",
-   "date": "2026-12-17T16:50:48+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2023/11/My-Time-At-Sandrock.jpg"
-  },
-  {
-   "title": "Bloodstained: The Scarlet Engagement fait les présentations pour tous ses personnages dans une nouvelle vidéo",
-   "link": "https://www.actugaming.net/bloodstained-the-scarlet-engagement-fait-les-presentations-pour-tous-ses-personnages-dans-une-nouvelle-video-843243/",
-   "date": "2026-12-17T16:07:08+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/bloodstained-scaled.jpg"
-  },
-  {
-   "title": "Red Dead Redemption 2 a été l’une des inspirations de CD Projekt RED pour The Witcher 4",
-   "link": "https://www.actugaming.net/red-dead-redemption-2-a-ete-lune-des-inspirations-de-cd-projekt-red-pour-the-witcher-4-843237/",
-   "date": "2026-12-17T15:39:56+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/the-witcher-4-03.jpg"
-  },
-  {
-   "title": "Une démo de Stranger Than Heaven vient de sortir, mais uniquement sur consoles pour le moment",
-   "link": "https://www.actugaming.net/une-demo-de-stranger-than-heaven-vient-de-sortir-mais-uniquement-sur-consoles-pour-le-moment-843231/",
-   "date": "2026-12-17T14:42:41+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/06/STRANGER-THAN-HEAVEN-1.jpg"
-  },
-  {
-   "title": "Avec son dernier concert, Clair Obscur: Expedition 33 n’aura eu besoin que de deux jours pour remplir le Stade de France",
-   "link": "https://www.actugaming.net/avec-son-dernier-concert-clair-obscur-expedition-33-naura-eu-besoin-que-de-deux-jours-pour-remplir-le-stade-de-france-843227/",
-   "date": "2026-12-17T14:15:35+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2026/12/clair-obscur-expedition-33.jpg"
-  },
-  {
-   "title": "Detroit Become Human continue de bien se vendre et atteint désormais un palier majeur",
-   "link": "https://www.actugaming.net/detroit-become-human-continue-de-bien-se-vendre-et-atteint-desormais-un-palier-majeur-843224/",
-   "date": "2026-12-17T14:02:05+00:00",
-   "source": "ActuGaming",
-   "image": "https://static.actugaming.net/media/2018/11/Detroit-Become-Human-Game.jpg"
   }
  ]
 }
